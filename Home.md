@@ -11,15 +11,14 @@ To contribute documentation:
 
  1. First, check the existing pages on this wiki for content we want to cover, and the existing documentation site to ensure the topic is not already covered.  If in doubt, ask!
  2. Then have a read of the [style guide](https://cookbook.nodered.org/styleguide).
- 3. If there is not a wiki page created for the documentation section you want to write, create a new page for a section and add a link.
- 4. Edit or create a page, and be sure to add an edit message to document what you did.
- 5. To track the status of the page, label the page with 
+ 3. If there is not a wiki page created for the documentation section you want to write, create a new page for a section and add a link.  To track the status of the page, label the page with 
  
   * **work in progress** - the page is still under development
   * **complete** - the page is mostly complete, waiting for a pull request from someone.
   * **published** - the page is done.  No more changes will be made to the page.
 
- 6. Work with the community to move content from **work in progress** to a **complete** stage. Once the group agrees its complete, move your content to the [web site repository](https://github.com/node-red/node-red.github.io) and make a pull request for final review.  Once it's added to the web site, mark the content as **published**.
+ 4. Edit or create a page, and be sure to add an edit message to document what you did.
+ 5. Work with the community to move content from **work in progress** to a **complete** stage. Once the group agrees its complete, move your content to the [web site repository](https://github.com/node-red/node-red.github.io) and make a pull request for final review.  Once it's added to the web site, mark the content as **published**.
 
 ### Documentation Pages
 

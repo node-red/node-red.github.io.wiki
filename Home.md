@@ -1,8 +1,8 @@
-To help co-ordinate and develop content for the Node-RED documentation, this wiki will be used to draft content we want to cover.
+To help co-ordinate and develop content for the Node-RED documentation, this wiki is used to draft content we want to cover.
 
 > Note that the Cookbook is managed [in a separate repository](https://github.com/node-red/cookbook.nodered.org).
 
-If you want to discuss any aspect, come join us in the #docs channel on [slack](https://nodered.org/slack).
+If you want to discuss any aspect of the documentation, come join us in the #docs channel on [slack](https://nodered.org/slack).
 
 The current documentation site is divided into 6 top level documents targeted to three different audiences: *flow developers*, *node developers* and *Node RED developers*.  This wiki (and the linked cookbook wiki) has a top level page for each category for drafting documentation.
 

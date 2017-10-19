@@ -1,6 +1,6 @@
 status: **work in progress**
 
-This documentation is targeted to Node-RED Users.
+This documentation audience is *flow developers*.
 
 ### Topics
 

@@ -21,3 +21,7 @@ These topics are suggested new topics.
 * Intro to the Core Nodes
 * Glossary - what things are called
 
+### Suggested changes
+
+- suggest moving *Embedding into an existing app* topic to a developer guide since it seems to have the same audience as the API Reference.  Possibly change name of API Reference to Developer Guide? - @mblackstock
+

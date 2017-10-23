@@ -2,7 +2,20 @@ status: **work in progress**
 
 This documentation audience is *flow developers*.
 
-### Topics
+### [Existing Topics](https://nodered.org/docs/user-guide/)
+
+These topics are complete, but may be improved.
+
+* [Configuration](https://nodered.org/docs/configuration)
+* [Security](https://nodered.org/docs/security)
+* [Logging](https://nodered.org/docs/logging)
+* [Command-line Admin](https://nodered.org/docs/node-red-admin)
+* [Writing Functions](https://nodered.org/docs/writing-functions)
+* [Embedding into an existing app](https://nodered.org/docs/embedding)
+
+### New Topics (from Trello)
+
+These topics are suggested new topics.
 
 * What is Flow-based Programming
 * Intro to the Core Nodes

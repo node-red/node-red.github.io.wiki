@@ -41,12 +41,15 @@ Should you need to change this, use the `npm --global config set prefix` command
 There are two potentially useful alternatives to the above approach.
 
 1. Using the Chocolatey package manager
+
    [Chocolatey](https://chocolatey.org/) is a package manager for Windows that is supposed to compete with apt-get or Yum and similar in Linux. People write installers using PowerShell. If you are already using Chocolatey and can find a suitable, maintained package then this might be helpful. Note however, that many packages have uncertain management and that the packages will result in different folder layouts than those mentioned above.
 
 2. Using a Node version manager
+
    Using a Node.js version manager can be very helpful if you are doing a lot of Node development and need to test against different versions. This was especially useful when Node was going through massive, rapid change. However that is less so now. Still, though, if you need to test against LTS and current streams a version manager will be helpful. You will need to reinstall global packages quite often however and will need to install against all versions of Node you are using.
 
 3. Node Chakra Core
+
    Microsoft maintain a parallel version of Node that uses the Microsoft Chakra JavaScript engine instead of V8. This is not recommended for Node-RED as it has not been tested.
 
 ### Install Node-RED

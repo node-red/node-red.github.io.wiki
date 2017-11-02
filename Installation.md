@@ -16,6 +16,7 @@ We also have specific instructions available for certain hardware platforms:
 
  - [Raspberry Pi](../hardware/raspberrypi)
  - [BeagleBone Black](../hardware/beagleboneblack)
+ - [Windows](https://github.com/node-red/node-red.github.io/wiki/Windows-Installation)
 
 Other download options are available [here](https://nodejs.org/dist/latest-v6.x/).
 

@@ -1,6 +1,6 @@
 This page gives specific instructions on setting up Node-RED in a Microsoft Windows environment. The instructions are specific to Windows 10 but should also work for Windows 7 and Windows Server from 2008R2. It is not advisable to use versions prior to Windows 7 or Windows Server 2008R2 due to lack of current support.
 
-**Note**: Some of the following instructions mention the "command prompt". Where this is used, it refers to either the cmd or PowerShell terminal shells. It is recommended to use PowerShell on all newer versions of Windows as this gives you access to commands and folder names that are closer to those of Linux/Mac. Also note that you should _not_ use an administrative (AKA "elevated") command prompt unless specifically instructed to.
+**Note**: Some of the following instructions mention the "command prompt". Where this is used, it refers to either the cmd or PowerShell terminal shells. It is [recommended to use PowerShell](https://support.microsoft.com/en-us/help/4027690/windows-powershell-is-replacing-command-prompt) on all newer versions of Windows as this gives you access to commands and folder names that are closer to those of Linux/Mac. Also note that you should _not_ use an administrative (AKA "elevated") command prompt unless specifically instructed to.
 
 ### Installing Node.JS
 
@@ -34,9 +34,20 @@ Node.JS is installed into the `Program Files` folder as you would expect. Howeve
 
 This is less than helpful if you are installing on a device with multiple user logins or on a server and installing using an admin login rather than the login of the user that will run Node application.
 
-To fix this, use the `npm config set prefix` command from a cmd or Power
+Should you need to change this, use the `npm --global config set prefix` command from a command prompt to change the location to somewhere accessible by the appropriate users. You will also need to change the global cache location with `npm config set cache <new cache location> --global`. Finally, change the `path` to use the new prefix location. You will need to log out or restart after this.
 
 #### Alternative Node.JS Installations
+
+There are two potentially useful alternatives to the above approach.
+
+1. Using the Chocolatey package manager
+   [Chocolatey](https://chocolatey.org/) is a package manager for Windows that is supposed to compete with apt-get or Yum and similar in Linux. People write installers using PowerShell. If you are already using Chocolatey and can find a suitable, maintained package then this might be helpful. Note however, that many packages have uncertain management and that the packages will result in different folder layouts than those mentioned above.
+
+2. Using a Node version manager
+   Using a Node.js version manager can be very helpful if you are doing a lot of Node development and need to test against different versions. This was especially useful when Node was going through massive, rapid change. However that is less so now. Still, though, if you need to test against LTS and current streams a version manager will be helpful. You will need to reinstall global packages quite often however and will need to install against all versions of Node you are using.
+
+3. Node Chakra Core
+   Microsoft maintain a parallel version of Node that uses the Microsoft Chakra JavaScript engine instead of V8. This is not recommended for Node-RED as it has not been tested.
 
 ### Install Node-RED
 

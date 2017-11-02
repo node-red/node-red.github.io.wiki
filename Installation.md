@@ -1,3 +1,8 @@
+status: **work in progress**
+
+Changes considered:
+- add sections specific to popular desktop operating systems (Windows, Mac, Linux) on how to install Node.js and Node-RED
+
 ### Install node.js
 
 We recommend the use of node.js **LTS 6.x**. Node-RED no longer supports node.js 0.10.x or 0.12.x.

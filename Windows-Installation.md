@@ -1,6 +1,8 @@
 This page gives specific instructions on setting up Node-RED in a Microsoft Windows environment. The instructions are specific to Windows 10 but should also work for Windows 7 and Windows Server from 2008R2. It is not advisable to use versions prior to Windows 7 or Windows Server 2008R2 due to lack of current support.
 
-**Note**: Some of the following instructions mention the "command prompt". Where this is used, it refers to either the cmd or PowerShell terminal shells. It is [recommended to use PowerShell](https://support.microsoft.com/en-us/help/4027690/windows-powershell-is-replacing-command-prompt) on all newer versions of Windows as this gives you access to commands and folder names that are closer to those of Linux/Mac. Also note that you should _not_ use an administrative (AKA "elevated") command prompt unless specifically instructed to.
+<div class="doc-callout">
+<b>Note</b>: Some of the following instructions mention the "command prompt". Where this is used, it refers to either the cmd or PowerShell terminal shells. It is <a href="https://support.microsoft.com/en-us/help/4027690/windows-powershell-is-replacing-command-prompt">recommended to use PowerShell</a> on all newer versions of Windows as this gives you access to commands and folder names that are closer to those of Linux/Mac. Also note that you should _not_ use an administrative (AKA "elevated") command prompt unless specifically instructed to. You will very likely need to be quite familiar with command prompts as you learn about Node-RED and Node.JS and it will be worth while reading some of the <a href="https://docs.microsoft.com/en-us/powershell/scripting/getting-started/fundamental/using-windows-powershell">Microsoft articles on PowerShell</a>. the <a href="http://powershelltutorial.net/">PowerShell Tutorial</a> and <a href="https://www.red-gate.com/simple-talk/sysadmin/powershell/powershell-one-liners-help,-syntax,-display-and--files/">PowerShell One-Liners</a> sites may also be helpful.
+</div>
 
 ### Installing Node.JS
 
@@ -32,6 +34,10 @@ Node.js also installs the npm package manager. You may see some Internet instruc
 
 Node.JS is installed into the `Program Files` folder as you would expect. However, if you install a global _module_ using `npm -g`, it is installed into the `%AppData%\npm` folder for the current user.
 
+<div class="doc-callout" id="dollar-help">
+<em>Note</em>: To see what a folder name like <code>%APPDATA%</code> translates to, you can simply type it into the address bar of the Windows File Explorer. Alternatively, in a command prompt, type the command <code>cd %APPDATA%</code>.
+</div>
+
 This is less than helpful if you are installing on a device with multiple user logins or on a server and installing using an admin login rather than the login of the user that will run Node application.
 
 Should you need to change this, use the `npm --global config set prefix` command from a command prompt to change the location to somewhere accessible by the appropriate users. You will also need to change the global cache location with `npm config set cache <new cache location> --global`. Finally, change the `path` to use the new prefix location. You will need to log out or restart after this.
@@ -52,22 +58,57 @@ There are two potentially useful alternatives to the above approach.
 
    Microsoft maintain a parallel version of Node that uses the Microsoft Chakra JavaScript engine instead of V8. This is not recommended for Node-RED as it has not been tested.
 
-### Install Node-RED
+### Installing Prerequisites
 
-The easiest way to install Node-RED is to use node's
-package manager, npm. To do so, run in a <a href="https://technet.microsoft.com/en-gb/library/cc947813%28v=ws.10%29.aspx">command shell as Administrator</a>.  Then you can install it as a global module which adds the command `node-red` to your system path:
+Many Node.js modules have binary components that will need compiling before they will work on Windows. To enable npm to compile binaries on the Windows platform, you will want to install the [windows-build-tools](https://github.com/felixrieseberg/windows-build-tools) module using the command:
+
+```
+npm install --global --production windows-build-tools
+```
+
+If you wish to have the built-in Python v2.7 install exposed for use, use the command `npm install --global --production --add-python-to-path windows-build-tools` instead.
+
+### Installing Node-RED
+
+The easiest way to install Node-RED is to use npm.   Then you can install it as a global module which adds the command `node-red` to your system path:
 
     npm install -g --unsafe-perm node-red
 
 <div class="doc-callout">
-<em>Note</em>: During the install some errors may be reported by the <code>node-gyp</code>
+<em>Notes</em>: 
+<ul>
+<li>Not all Node.JS modules will work under windows, check the install output carefully for any errors.</li>
+<li>During the install some errors may be reported by the <code>node-gyp</code>
 command. These are typically <em>non-fatal</em> errors and are related to optional dependencies
 that require a compiler in order to build them. <b>Node-RED will work without these
-optional dependencies</b>, but you may find additional node modules that require the
-ability to compile native code. You can find out how to install the <code>node-gyp</code>
-compiler dependencies <a href="https://github.com/TooTallNate/node-gyp#installation">here</a>.
+optional dependencies</b>. If you get fatal errors, firstly check that you installed the <code>windows-build-tools</code> module (see prerequisites above) and that you either restarted or logged out and back in first.</li>
+</ul>
 </p>
 </div>
+
+### Updating Node-RED
+
+Once everything is installed, updating Node-RED is easy. From a command prompt, run:
+
+```
+npm update node-red -g
+```
+
+You should also be able to see if Node-RED needs updating by running:
+
+```
+npm outdated -g
+```
+
+### Running Node-RED
+
+Once installed, the simple way to run Node-RED is to use the `node-red` command in a command prompt. This will output the Node-RED log to the terminal. You must keep the terminal open in order to keep Node-RED running.
+
+Note that this will create a new folder in your `%HOMEPATH%` folder called `.node-red`. This is your `userDir` folder, think of it as the home folder for Node-RED configuration for the current user. You will often see this referred to as `~/.node-red` in documentation. `~` is shorthand for the user home folder on Unix-like systems. You can use the same reference if using PowerShell as your command line as recommended. If you are using the older `cmd` shell, that won't work.
+
+If you are using Windows to develop Node-RED flows or nodes, you may find it helpful to use [PM2](http://pm2.keymetrics.io/) to run Node-RED. This can be configured to automatically restart when files change, always keep Node-RED running and manage log output.
+
+If you want to use Windows as a production platform for Node-RED, you will want to have a Windows Task Scheduler job set up. Go to the start menu and type "task scheduler" and click on the result. Click on "Create Task..." in the right-hand menu. Follow the steps to create a new task. Make sure that you use the user login that you've used to set up and do the initial run of Node-RED. You can use an "At startup" trigger to always run Node-RED at system startup. Use the Action "Start a program" with details set to "C:\Users\<user>\AppData\Roaming\npm\node-red.cmd" (replace <user> with your actual user. You may wish to make sure that it only starts if the network is available. You may also wish to restart if the job fails. Perhaps restarting every minute but only 3 times - if it won't start by then, the error is fatal and will need some other intervention. You can check for failures by looking in the event log. If you want to get access to the logs when running this way, you should amend the node-red.cmd file to redirect std and error outputs to a file (creating an alternative startup file would be better so that it isn't overwritten on updates).
 
 
 

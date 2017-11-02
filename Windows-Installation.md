@@ -1,6 +1,8 @@
 This page gives specific instructions on setting up Node-RED in a Microsoft Windows environment. The instructions are specific to Windows 10 but should also work for Windows 7 and Windows Server from 2008R2. It is not advisable to use versions prior to Windows 7 or Windows Server 2008R2 due to lack of current support.
 
-### Node.JS
+**Note**: Some of the following instructions mention the "command prompt". Where this is used, it refers to either the cmd or PowerShell terminal shells. It is recommended to use PowerShell on all newer versions of Windows as this gives you access to commands and folder names that are closer to those of Linux/Mac. Also note that you should _not_ use an administrative (AKA "elevated") command prompt unless specifically instructed to.
+
+### Installing Node.JS
 
 It is recommended to use the currently supported LTS (Long Term Support) version of Node.JS for Node-RED, check on the main [Node-RED installation page](https://nodered.org/docs/getting-started/installation) for the currently recommended release (v6.x as of the time of writing).
 
@@ -25,6 +27,14 @@ v6.11.3
 ```
 
 Node.js also installs the npm package manager. You may see some Internet instructions that recommend installing later releases of npm than the one that comes with the Node.JS release - this is **not** recommended as it is too easy to later end up with an incompatible version. Node.js releases are very regular and that is sufficient to keep npm updated.
+
+#### NPM Global File Locations
+
+Node.JS is installed into the `Program Files` folder as you would expect. However, if you install a global _module_ using `npm -g`, it is installed into the `%AppData%\npm` folder for the current user.
+
+This is less than helpful if you are installing on a device with multiple user logins or on a server and installing using an admin login rather than the login of the user that will run Node application.
+
+To fix this, use the `npm config set prefix` command from a cmd or Power
 
 #### Alternative Node.JS Installations
 

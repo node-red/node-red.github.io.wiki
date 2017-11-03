@@ -13,7 +13,7 @@ Download the appropriate MSI file install version of Node.js from the official [
 Run the downloaded MSI file and accept the defaults.
 
 <div class="doc-callout">
-<b>Note</b>: It is recommended to use the currently supported LTS (Long Term Support) version of Node.js for Node-RED, check on the main [Node-RED installation page](https://nodered.org/docs/getting-started/installation) for the currently recommended release (v6.x as of the time of writing).  If the version recommended by Node-RED isn't the same as the current LTS release, you can use the [Releases page](https://nodejs.org/en/download/releases/) to find the appropriate release number.
+<em>Note</em>: It is recommended to use the currently supported LTS (Long Term Support) version of Node.js for Node-RED, check on the main <a href="https://nodered.org/docs/getting-started/installation">Node-RED installation page</a> for the currently recommended release (v6.x as of the time of writing).  If the version recommended by Node-RED isn't the same as the current LTS release, you can use the <a href="https://nodejs.org/en/download/releases/">Releases page</a> to find the appropriate release number.
 </div>
 
 It is generally best to reboot after installing Node.js to make sure that all of the environment variables are correctly picked up. You will, at least, need to log out and back in again.
@@ -34,7 +34,7 @@ The easiest way to install Node-RED is to use node’s package manager, npm. Ins
     npm install -g --unsafe-perm node-red
 
 <div class="doc-callout">
-<em>Note</em>: 
+<em>Notes</em>: 
 <ul>
 <li>Not all Node.js modules will work under windows, check the install output carefully for any errors.</li>
 <li>During the install some errors may be reported by the <code>node-gyp</code>
@@ -42,7 +42,6 @@ command. These are typically <em>non-fatal</em> errors and are related to option
 that require a compiler in order to build them. <b>Node-RED will work without these
 optional dependencies</b>. If you get fatal errors, firstly check that you installed the <code>windows-build-tools</code> module (see prerequisites above) and that you either restarted or logged out and back in first.</li>
 </ul>
-</p>
 </div>
 
 #### 3. Run Node-RED

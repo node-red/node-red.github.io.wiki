@@ -50,7 +50,7 @@ optional dependencies</b>. If you get fatal errors, firstly check that you insta
 
 #### 3. Run Node-RED
 
-Once installed, you are ready to [run Node-RED](Running on Windows).
+Once installed, you are ready to [[run Node-RED|Running on Windows]].
 
 ### Advanced
 

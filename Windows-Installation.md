@@ -32,7 +32,7 @@ You should receive back output that looks similar to:
     3.10.10
 #### 2. Install Node.js Windows Build Tools
 
-Many Node.js modules used by Node-RED Nodes have binary components that will need compiling before they will work on Windows. To enable npm to compile binaries on the Windows platform, you will want to install the windows-build-tools module using the command:
+Many Node.js modules used by Node-RED or installed nodes have binary components that will need compiling before they will work on Windows. To enable npm to compile binaries on the Windows platform, you will want to install the windows-build-tools module using the command:
 
     npm install --global --production windows-build-tools
 

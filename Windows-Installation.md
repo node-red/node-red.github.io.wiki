@@ -13,16 +13,20 @@ Download the appropriate MSI file install version of Node.js from the official [
 Run the downloaded MSI file and accept the defaults.
 
 <div class="doc-callout">
-<em>Note</em>: It is recommended to use the currently supported LTS (Long Term Support) version of Node.js for Node-RED, check on the main <a href="https://nodered.org/docs/getting-started/installation">Node-RED installation page</a> for the currently recommended release (v6.x as of the time of writing).  If the version recommended by Node-RED isn't the same as the current LTS release, you can use the <a href="https://nodejs.org/en/download/releases/">Releases page</a> to find the appropriate release number.
+<em>Notes</em>:
+<ul>
+<li>It is recommended to use the currently supported LTS (Long Term Support) version of Node.js for Node-RED, check on the main <a href="https://nodered.org/docs/getting-started/installation">Node-RED installation page</a> for the currently recommended release (v6.x as of the time of writing).</li>
+<li>If the version recommended by Node-RED isn't the same as the current LTS release, you can use the <a href="https://nodejs.org/en/download/releases/">Releases page</a> to find the appropriate release number.</li>
+</ul>
 </div>
 
 It is generally best to reboot after installing Node.js to make sure that all of the environment variables are correctly picked up. You will, at least, need to log out and back in again.
 
-Once installed, open a command prompt and run the following command:
+Once installed, open a command prompt and run the following command to ensure Node.js and npm are installed correctly:
 
     node --version && npm --version
 
-You should receive back output that looks like:
+You should receive back output that looks similar to:
 
     v6.11.3
     3.10.10

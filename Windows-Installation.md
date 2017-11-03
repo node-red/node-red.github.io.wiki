@@ -6,19 +6,19 @@ This page gives specific instructions on setting up Node-RED in a Microsoft Wind
 
 ### Quick Start
 
-#### Install Node.js
+#### 1. Install Node.js
 
 Download the appropriate MSI file install version of Node.js from the official [Node.js home page](https://nodejs.org/en/). It will offer you the best version for your system.
 
 Run the downloaded MSI file and accept the defaults.
 
 <div class="doc-callout">
-<b>Notes</b>: It is recommended to use the currently supported LTS (Long Term Support) version of Node.js for Node-RED, check on the main [Node-RED installation page](https://nodered.org/docs/getting-started/installation) for the currently recommended release (v6.x as of the time of writing).  If the version recommended by Node-RED isn't the same as the current LTS release, you can use the [Releases page](https://nodejs.org/en/download/releases/) to find the appropriate release number.
+<b>Note</b>: It is recommended to use the currently supported LTS (Long Term Support) version of Node.js for Node-RED, check on the main [Node-RED installation page](https://nodered.org/docs/getting-started/installation) for the currently recommended release (v6.x as of the time of writing).  If the version recommended by Node-RED isn't the same as the current LTS release, you can use the [Releases page](https://nodejs.org/en/download/releases/) to find the appropriate release number.
 </div>
 
 It is generally best to reboot after installing Node.js to make sure that all of the environment variables are correctly picked up. You will, at least, need to log out and back in again.
 
-Once installed, open a cmd or PowerShell prompt and run the following command:
+Once installed, open a command prompt and run the following command:
 
     node --version && npm --version
 
@@ -27,7 +27,7 @@ You should receive back output that looks like:
     v6.11.3
     3.10.10
 
-#### Install Node-RED
+#### 2. Install Node-RED
 
 The easiest way to install Node-RED is to use node’s package manager, npm. Installing Node-RED as a global module adds the command `node-red` to your system path.  Execute the following at the command prompt:
 
@@ -45,7 +45,7 @@ optional dependencies</b>. If you get fatal errors, firstly check that you insta
 </p>
 </div>
 
-#### Next
+#### 3. Run Node-RED
 
 Once installed, you are ready to [run Node-RED](https://nodered.org/docs/getting-started/running).
 

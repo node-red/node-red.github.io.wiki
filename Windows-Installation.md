@@ -30,8 +30,17 @@ You should receive back output that looks similar to:
 
     v6.11.3
     3.10.10
+#### 2. Install Node.js Windows Build Tools
 
-#### 2. Install Node-RED
+Many Node.js modules used by Node-RED Nodes have binary components that will need compiling before they will work on Windows. To enable npm to compile binaries on the Windows platform, you will want to install the windows-build-tools module using the command:
+
+    npm install --global --production windows-build-tools
+
+If you wish to have the built-in Python v2.7 install exposed for use, use the command:
+
+    npm install --global --production --add-python-to-path windows-build-tools instead.
+
+#### 3. Install Node-RED
 
 The easiest way to install Node-RED is to use node’s package manager, npm. Installing Node-RED as a global module adds the command `node-red` to your system path.  Execute the following at the command prompt:
 
@@ -48,7 +57,7 @@ optional dependencies</b>. If you get fatal errors, firstly check that you insta
 </ul>
 </div>
 
-#### 3. Run Node-RED
+#### 4. Run Node-RED
 
 Once installed, you are ready to [[run Node-RED|Running on Windows]].
 
@@ -110,16 +119,6 @@ There are two potentially useful alternatives to the above approach.
 3. Node Chakra Core
 
    Microsoft maintain a parallel version of Node that uses the Microsoft Chakra JavaScript engine instead of V8. This is not recommended for Node-RED as it has not been tested.
-
-### Installing Prerequisites
-
-Many Node.js modules have binary components that will need compiling before they will work on Windows. To enable npm to compile binaries on the Windows platform, you will want to install the [windows-build-tools](https://github.com/felixrieseberg/windows-build-tools) module using the command:
-
-```
-npm install --global --production windows-build-tools
-```
-
-If you wish to have the built-in Python v2.7 install exposed for use, use the command `npm install --global --production --add-python-to-path windows-build-tools` instead.
 
 ### Updating Node-RED
 

@@ -72,8 +72,6 @@ In this section, we provide you with information on alternative ways to install 
 
 Standard installations of Node.js on Windows require local administrator rights. Download the appropriate version from the official [Node.js home page](https://nodejs.org/en/). It will offer you the best version. While you can use either 32 bit or 64 bit versions on 64 bit Windows, it is recommended to use the 64bit version of Node. If for some reason, you need a different installation, you can use the [Downloads Page](https://nodejs.org/en/download/).
 
-If the version recommended by Node-RED isn't the same as the current LTS release, you can use the [Releases page](https://nodejs.org/en/download/releases/) to find the appropriate release number.
-
 There are two potentially useful alternatives to installing Node.js with the MSI installer.
 
 1. Using the Chocolatey package manager

@@ -62,21 +62,17 @@ optional dependencies</b>. If you get fatal errors, firstly check that you insta
 
 Once installed, you are ready to [[run Node-RED|Running on Windows]].
 
-### Advanced
+### Alternative Installations on Windows
 
-In this section, we provide you with more advanced information on installing, updating and troubleshooting Node.js and Node-RED on Windows.
+In this section, we provide you with information on alternative ways to install Node.js and npm for running Node-RED on Windows.
 
 <div class="doc-callout">
 <b>Note</b>: You should _not_ use an administrative (AKA "elevated") command prompt unless specifically instructed to. You will very likely need to be quite familiar with command prompts as you learn about Node-RED and Node.js and it will be worth while reading some of the <a href="https://docs.microsoft.com/en-us/powershell/scripting/getting-started/fundamental/using-windows-powershell">Microsoft articles on PowerShell</a>. the <a href="http://powershelltutorial.net/">PowerShell Tutorial</a> and <a href="https://www.red-gate.com/simple-talk/sysadmin/powershell/powershell-one-liners-help,-syntax,-display-and--files/">PowerShell One-Liners</a> sites may also be helpful.
 </div>
 
-#### Installing Node.js
-
 Standard installations of Node.js on Windows require local administrator rights. Download the appropriate version from the official [Node.js home page](https://nodejs.org/en/). It will offer you the best version. While you can use either 32 bit or 64 bit versions on 64 bit Windows, it is recommended to use the 64bit version of Node. If for some reason, you need a different installation, you can use the [Downloads Page](https://nodejs.org/en/download/).
 
 If the version recommended by Node-RED isn't the same as the current LTS release, you can use the [Releases page](https://nodejs.org/en/download/releases/) to find the appropriate release number.
-
-#### Alternative Node.js Installations
 
 There are two potentially useful alternatives to installing Node.js with the MSI installer.
 
@@ -96,7 +92,7 @@ There are two potentially useful alternatives to installing Node.js with the MSI
 
 When you install Node.js, you are also installing the npm package manager. You may see some Internet instructions that recommend installing later releases of npm than the one that comes with the Node.js release - this is **not** recommended as it is too easy to later end up with an incompatible version. Node.js releases are very regular and that is sufficient to keep npm updated.
 
-##### Changing the npm Global File Location
+#### Changing the npm Global File Location
 
 Node.js is installed into the `Program Files` folder as you would expect. However, if you install a global _package_ using `npm -g`, it is installed into the `%AppData%\npm` folder for the current user.
 

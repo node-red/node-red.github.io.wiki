@@ -20,7 +20,7 @@ Run the downloaded MSI file and accept the defaults.
 </ul>
 </div>
 
-It is generally best to reboot after installing Node.js to make sure that all of the environment variables are correctly picked up. You will, at least, need to log out and back in again.
+Reboot after installing Node.js to make sure that all of the environment variables are correctly picked up.
 
 Once installed, open a command prompt and run the following command to ensure Node.js and npm are installed correctly:
 
@@ -30,9 +30,10 @@ You should receive back output that looks similar to:
 
     v6.11.3
     3.10.10
+
 #### 2. Install Node.js Windows Build Tools
 
-Many Node.js modules used by Node-RED or installed nodes have binary components that will need compiling before they will work on Windows. To enable npm to compile binaries on the Windows platform, you will want to install the windows-build-tools module using the command:
+Many Node.js modules used by Node-RED or installed nodes have binary components that will need compiling before they will work on Windows. To enable npm to compile binaries on the Windows platform, install the windows-build-tools module using the command:
 
     npm install --global --production windows-build-tools
 
@@ -42,7 +43,7 @@ If you wish to have the built-in Python v2.7 install exposed for use, use the co
 
 #### 3. Install Node-RED
 
-The easiest way to install Node-RED is to use node’s package manager, npm. Installing Node-RED as a global module adds the command `node-red` to your system path.  Execute the following at the command prompt:
+The easiest way to install Node-RED is to use node’s package manager, npm.  Installing Node-RED as a global module adds the command `node-red` to your system path.  Execute the following at the command prompt:
 
     npm install -g --unsafe-perm node-red
 
@@ -71,30 +72,33 @@ In this section, we provide you with more advanced information on installing, up
 
 #### Installing Node.js
 
-It is recommended to use the currently supported LTS (Long Term Support) version of Node.js for Node-RED, check on the main [Node-RED installation page](https://nodered.org/docs/getting-started/installation) for the currently recommended release (v6.x as of the time of writing).
-
-Standard installations of Node.js on Windows require local administrator rights. Download the appropriate version from the official [Node.js home page](https://nodejs.org/en/). It will offer you the best version. You can use either 32bit or 64bit versions, if you are using 64bit Windows, it is recommended to use the 64bit version of Node. If for some reason, you need a different installation option, you can use the [Downloads Page](https://nodejs.org/en/download/).
+Standard installations of Node.js on Windows require local administrator rights. Download the appropriate version from the official [Node.js home page](https://nodejs.org/en/). It will offer you the best version. While you can use either 32 bit or 64 bit versions on 64 bit Windows, it is recommended to use the 64bit version of Node. If for some reason, you need a different installation, you can use the [Downloads Page](https://nodejs.org/en/download/).
 
 If the version recommended by Node-RED isn't the same as the current LTS release, you can use the [Releases page](https://nodejs.org/en/download/releases/) to find the appropriate release number.
 
-Run the downloaded MSI file and accept the defaults.
+#### Alternative Node.js Installations
 
-It is generally best to reboot after installation to make sure that all of the environment variables are correctly picked up. You will, at least, need to log out and back in again.
+There are two potentially useful alternatives to installing Node.js with the MSI installer.
 
-Once installed, open a cmd or PowerShell prompt and run the following command:
+1. Using the Chocolatey package manager
 
-    node --version && npm --version
+   [Chocolatey](https://chocolatey.org/) is a package manager for Windows similar to APT or yum on Linux and brew on the Macintosh platforms. If you are already using Chocolatey, you may want to use this tool to install Node.js (e.g. using the `nodejs-lts` package).  Note however, that many packages have uncertain management and that these packages may use different folder locations than those mentioned above.
 
-You should receive back output that looks like:
+2. Using a Node version manager
 
-    v6.11.3
-    3.10.10
+   Using a Node.js version manager such as [nvm-windows](https://github.com/coreybutler/nvm-windows) can be very helpful if you are doing Node.s development and need to test against different versions. Keep in mind that you will need to reinstall global packages and may need to re-install local packages when when you switch the version of Node you are using.
 
-Node.js also installs the npm package manager. You may see some Internet instructions that recommend installing later releases of npm than the one that comes with the Node.js release - this is **not** recommended as it is too easy to later end up with an incompatible version. Node.js releases are very regular and that is sufficient to keep npm updated.
+<div class="doc-callout">
+<b>Note</b>:  Microsoft maintain a parallel version of Node that uses the Microsoft Chakra Core JavaScript engine instead of V8. This is not recommended for Node-RED as it has not been tested.
+</div>
 
-#### NPM Global File Locations
+#### npm on Windows
 
-Node.js is installed into the `Program Files` folder as you would expect. However, if you install a global _module_ using `npm -g`, it is installed into the `%AppData%\npm` folder for the current user.
+When you install Node.js, you are also installing the npm package manager. You may see some Internet instructions that recommend installing later releases of npm than the one that comes with the Node.js release - this is **not** recommended as it is too easy to later end up with an incompatible version. Node.js releases are very regular and that is sufficient to keep npm updated.
+
+##### Changing the npm Global File Location
+
+Node.js is installed into the `Program Files` folder as you would expect. However, if you install a global _package_ using `npm -g`, it is installed into the `%AppData%\npm` folder for the current user.
 
 <div class="doc-callout" id="dollar-help">
 <em>Note</em>: To see what a folder name like <code>%APPDATA%</code> translates to, you can simply type it into the address bar of the Windows File Explorer. Alternatively, in a command prompt, type the command <code>cd %APPDATA%</code>.
@@ -102,25 +106,11 @@ Node.js is installed into the `Program Files` folder as you would expect. Howeve
 
 This is less than helpful if you are installing on a device with multiple user logins or on a server and installing using an admin login rather than the login of the user that will run Node application.
 
-Should you need to change this, use the `npm --global config set prefix` command from a command prompt to change the location to somewhere accessible by the appropriate users. You will also need to change the global cache location with `npm config set cache <new cache location> --global`. Finally, change the `path` to use the new prefix location. You will need to log out or restart after this.
-
-#### Alternative Node.js Installations
-
-There are two potentially useful alternatives to the above approach.
-
-1. Using the Chocolatey package manager
-
-   [Chocolatey](https://chocolatey.org/) is a package manager for Windows that is supposed to compete with apt-get or Yum and similar in Linux. People write installers using PowerShell. If you are already using Chocolatey and can find a suitable, maintained package then this might be helpful. Note however, that many packages have uncertain management and that the packages will result in different folder layouts than those mentioned above.
-
-2. Using a Node version manager
-
-   Using a Node.js version manager can be very helpful if you are doing a lot of Node development and need to test against different versions. This was especially useful when Node was going through massive, rapid change. However that is less so now. Still, though, if you need to test against LTS and current streams a version manager will be helpful. You will need to reinstall global packages quite often however and will need to install against all versions of Node you are using.
-
-3. Node Chakra Core
-
-   Microsoft maintain a parallel version of Node that uses the Microsoft Chakra JavaScript engine instead of V8. This is not recommended for Node-RED as it has not been tested.
+Should you need to change the global file location, use the `npm --global config set prefix` command from a command prompt to change the location to somewhere accessible by the appropriate users. You will also need to change the global cache location with `npm config set cache <new cache location> --global`. Finally, change the `path` to use the new prefix location. You will need to log out or restart after this.
 
 ### Updating Node-RED
+
+_is this unique to windows, or does it belong elsewhere in the documentation_
 
 Once everything is installed, updating Node-RED is easy. From a command prompt, run:
 

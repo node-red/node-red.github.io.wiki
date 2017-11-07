@@ -50,6 +50,8 @@ If you wish to have the built-in Python v2.7 install exposed for use, use the co
 
 #### 3. Install Node-RED
 
+`DCJ:: so you can install with or with admin...  Need to specify which - so user doesn't just use the window from the previous step...`
+
 Installing Node-RED as a global module adds the command `node-red` to your system path.  Execute the following at the command prompt:
 
     npm install -g --unsafe-perm node-red

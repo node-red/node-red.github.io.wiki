@@ -14,8 +14,8 @@ Download the latest 8.x LTS version of Node.js from the official [Node.js home p
 
 Run the downloaded MSI file and accept the defaults.
 
-`DCJ:: is this really necessary... uurgh
-Tested: - you don't need to reboot IF you open the command prompt AFTER installation completes.`
+`DCJ:: is this really necessary... uurgh`
+`Tested: - you don't need to reboot IF you open the command prompt AFTER installation completes.`
 
 Reboot after installing Node.js to make sure that all of the environment variables are correctly picked up.
 
@@ -28,8 +28,8 @@ You should receive back output that looks similar to:
     v8.9.0
     5.5.1
 
-`DCJ:: Will the && syntax work if not in Powershell ??
-Tested: - actually it seems to work in command prompt - but NOT in powershell - please confirm`
+`DCJ:: Will the && syntax work if not in Powershell ??`
+`Tested: - actually it seems to work in command prompt - but NOT in powershell - please confirm`
 
 #### 2. Install Node.js Windows Build Tools
 

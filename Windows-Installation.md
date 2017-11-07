@@ -22,7 +22,8 @@ Run the downloaded MSI file and accept the defaults.
 > </ul>
 > </div>
 
-`DCJ:: is this really necessary... uurgh`
+`DCJ:: is this really necessary... uurgh
+Tested: - you don't need to reboot IF you open the command prompt AFTER installation completes.`
 
 Reboot after installing Node.js to make sure that all of the environment variables are correctly picked up.
 
@@ -32,15 +33,21 @@ Once installed, open a command prompt and run the following command to ensure No
 
 You should receive back output that looks similar to:
 
-    v6.11.3
-    3.10.10
-`DCJ:: let's aim for 8.9 at least... and will the && syntax work if not in Powershell ??`
+    v8.9.0
+    5.5.1
+
+`DCJ:: let's aim for 8.9 at least... and will the && syntax work if not in Powershell ??
+Tested: - actually it seems to work in command prompt - but NOT in powershell - please confirm`
 
 #### 2. Install Node.js Windows Build Tools
+
+`DCJ:: You need to run this bit as admin so need some words about starting command prompt using right click etc`
 
 Many Node.js modules used by Node-RED or installed nodes have binary components that will need compiling before they will work on Windows. To enable npm to compile binaries on the Windows platform, install the windows-build-tools module using the command:
 
     npm install --global --production windows-build-tools
+
+`DCJ:: would a quick start user know why they would want this (python line below) ? should it be here ?`
 
 If you wish to have the built-in Python v2.7 install exposed for use, use the command:
 
@@ -87,7 +94,7 @@ There are two potentially useful alternatives to installing Node.js with the MSI
 
 2. Using a Node version manager
 
-   Using a Node.js version manager such as [nvm-windows](https://github.com/coreybutler/nvm-windows) can be very helpful if you are doing Node.s development and need to test against different versions. Keep in mind that you will need to reinstall global packages and may need to re-install local packages when when you switch the version of Node you are using.
+   Using a Node.js version manager such as [nvm-windows](https://github.com/coreybutler/nvm-windows) can be very helpful if you are doing Node.js development and need to test against different versions. Keep in mind that you will need to reinstall global packages and may need to re-install local packages when when you switch the version of Node you are using.
 
 > <div class="doc-callout">
 > <em>Note</em>: Microsoft maintain a parallel version of Node that uses the Microsoft Chakra Core JavaScript engine instead of V8. This is not recommended for Node-RED as it has not been tested.

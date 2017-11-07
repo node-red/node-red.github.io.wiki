@@ -1,15 +1,10 @@
 Status: **work in progress**
 
----
-layout: docs
-toc: getting-started-toc.html
-title: Upgrading
----
-
-<div class="doc-callout"><em>Note</em>: if you are using the preinstalled version
-on a Raspberry Pi, please refer to <a href="/docs/hardware/raspberrypi">these instructions for <b>upgrading a Pi</b></a>.</div>
-
-<div class="doc-callout"><em>Note</em>: if you are using Windoes do not use sudo when executing these commands.</div>
+> <div class="doc-callout">
+> <em>Note</em>: if you are using the preinstalled version
+> on a Raspberry Pi, please refer to <a href="/docs/hardware/raspberrypi">these instructions for <b>upgrading a Pi</b></a>. 
+>  If you are using Windows <b>do not use sudo when executing these commands</b>.
+> </div>
 
 Currently we require the use of npm version 2 or later, please check which version you
 have installed by running the command `npm -v` before upgrading. If necessary run

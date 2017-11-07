@@ -35,7 +35,7 @@ You should receive back output that looks similar to:
 
 #### 2. Install Node.js Windows Build Tools
 
-`DCJ:: You need to run this bit as admin so need some words about starting command prompt using right click etc`
+`DCJ:: Do you need to run this bit as admin so need some words about starting command prompt using right click etc`
 `DCJ:: Are these tools actually needed for a quickstart ? (as they take ages to install - over 1000 secs !!!)`
 
 Many Node.js modules used by Node-RED or installed nodes have binary components that will need compiling before they will work on Windows. To enable npm to compile binaries on the Windows platform, install the windows-build-tools module using the command:
@@ -52,9 +52,6 @@ If you wish to have the built-in Python v2.7 install exposed for use, use the co
 
 Installing Node-RED as a global module adds the command `node-red` to your system path.  Execute the following at the command prompt:
 
-`DCJ:: Do you need to be admin to do this step ???`
-`I think you do...  please confirm`
-
     npm install -g --unsafe-perm node-red
 
 > <div class="doc-callout">
@@ -69,8 +66,6 @@ Installing Node-RED as a global module adds the command `node-red` to your syste
 > </div>
 
 #### 4. Run Node-RED
-
-`DCJ:: at this point you need to close the admin window and use a normal command prompt...`
 
 Once installed, you are ready to [[run Node-RED|Running on Windows]].
 

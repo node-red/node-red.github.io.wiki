@@ -14,11 +14,11 @@ Download the latest 8.x LTS version of Node.js from the official [Node.js home p
 
 Run the downloaded MSI file and accept the defaults.
 
-`DCJ:: is this really necessary... uurgh`
-
-`Tested: - you don't need to reboot IF you open the command prompt AFTER installation completes.`
+`DCJ:: is this reboot really necessary... uurgh`
 
 Reboot after installing Node.js to make sure that all of the environment variables are correctly picked up.
+
+`DCJ:: Tested: - you don't need to reboot IF you open the command prompt AFTER installation completes.`
 
 Once installed, open a command prompt and run the following command to ensure Node.js and npm are installed correctly:
 

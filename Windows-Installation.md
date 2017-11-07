@@ -70,6 +70,8 @@ Installing Node-RED as a global module adds the command `node-red` to your syste
 
 #### 4. Run Node-RED
 
+`DCJ:: at this point you need to close the admin window and use a normal command prompt...`
+
 Once installed, you are ready to [[run Node-RED|Running on Windows]].
 
 ### Alternative Installations on Windows

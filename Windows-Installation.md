@@ -4,9 +4,13 @@ This page gives specific instructions on setting up Node-RED in a Microsoft Wind
 > <b>Note</b>: Some of the following instructions mention the "command line" or "command prompt". Where this is used, it refers to either the Windows cmd or PowerShell terminal shells. It is <a href="https://support.microsoft.com/en-us/help/4027690/windows-powershell-is-replacing-command-prompt">recommended to use PowerShell</a> on all newer versions of Windows as this gives you access to commands and folder names that are closer to those of Linux/Mac.
 > </div>
 
+`DCJ:: can we be consistent and only use command prompt (and remove the other from above)`
+
 ### Quick Start
 
 #### 1. Install Node.js
+
+`DCJ:: Let's just test this on 8.9 LTS and then change wording to be just 8.x LTS - and then remove the notes below`
 
 Download the appropriate MSI file install version of Node.js from the official [Node.js home page](https://nodejs.org/en/). It will offer you the best version for your system.
 
@@ -20,6 +24,8 @@ Run the downloaded MSI file and accept the defaults.
 > </ul>
 > </div>
 
+`DCJ:: is this really necessary... uurgh`
+
 Reboot after installing Node.js to make sure that all of the environment variables are correctly picked up.
 
 Once installed, open a command prompt and run the following command to ensure Node.js and npm are installed correctly:
@@ -30,6 +36,7 @@ You should receive back output that looks similar to:
 
     v6.11.3
     3.10.10
+`DCJ:: let's aim for 8.9 at least... and will the && syntax work if not in Powershell ??`
 
 #### 2. Install Node.js Windows Build Tools
 
@@ -43,7 +50,9 @@ If you wish to have the built-in Python v2.7 install exposed for use, use the co
 
 #### 3. Install Node-RED
 
-The easiest way to install Node-RED is to use node’s package manager, npm.  Installing Node-RED as a global module adds the command `node-red` to your system path.  Execute the following at the command prompt:
+Installing Node-RED as a global module adds the command `node-red` to your system path.  Execute the following at the command prompt:
+
+`DCJ:: Do you need to be admin to do this step ???`
 
     npm install -g --unsafe-perm node-red
 

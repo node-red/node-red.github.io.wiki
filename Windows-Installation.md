@@ -39,7 +39,7 @@ Many Node.js modules used by Node-RED or installed nodes have binary components 
 
 If you wish to have the built-in Python v2.7 install exposed for use, use the command:
 
-    npm install --global --production --add-python-to-path windows-build-tools instead.
+    npm install --global --production --add-python-to-path windows-build-tools
 
 #### 3. Install Node-RED
 

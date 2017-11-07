@@ -54,7 +54,7 @@ The easiest way to install Node-RED is to use node’s package manager, npm.  In
 > <li>During the install some errors may be reported by the <code>node-gyp</code>
 > command. These are typically <em>non-fatal</em> errors and are related to optional dependencies
 > that require a compiler in order to build them. <b>Node-RED will work without these
-> optional dependencies</b>. If you get fatal errors, firstly check that you installed the <code>windows-build-tools</code> module (see prerequisites above) and that you either restarted or logged out and back in first.</li>
+> optional dependencies</b>. If you get fatal errors, firstly check that you installed the <code>windows-build-tools</code> module (in step 2) and that you either restarted or logged out and back in first.</li>
 > </ul>
 > </div>
 

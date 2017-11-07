@@ -10,17 +10,9 @@ This page gives specific instructions on setting up Node-RED in a Microsoft Wind
 
 `DCJ:: Let's just test this on 8.9 LTS and then change wording to be just 8.x LTS - and then remove the notes below`
 
-Download the appropriate MSI file install version of Node.js from the official [Node.js home page](https://nodejs.org/en/). It will offer you the best version for your system.
+Download the latest 8.x LTS version of Node.js from the official [Node.js home page](https://nodejs.org/en/). It will offer you the best version for your system.
 
 Run the downloaded MSI file and accept the defaults.
-
-> <div class="doc-callout">
-> <em>Notes</em>:
-> <ul>
-> <li>It is recommended to use the currently supported LTS (Long Term Support) version of Node.js for Node-RED, check on the main <a href="https://nodered.org/docs/getting-started/installation">Node-RED installation page</a> for the currently recommended release (v6.x as of the time of writing).</li>
-> <li>If the version recommended by Node-RED isn't the same as the current LTS release, you can use the <a href="https://nodejs.org/en/download/releases/">Releases page</a> to find the appropriate release number.</li>
-> </ul>
-> </div>
 
 `DCJ:: is this really necessary... uurgh
 Tested: - you don't need to reboot IF you open the command prompt AFTER installation completes.`
@@ -36,12 +28,13 @@ You should receive back output that looks similar to:
     v8.9.0
     5.5.1
 
-`DCJ:: let's aim for 8.9 at least... and will the && syntax work if not in Powershell ??
+`DCJ:: Will the && syntax work if not in Powershell ??
 Tested: - actually it seems to work in command prompt - but NOT in powershell - please confirm`
 
 #### 2. Install Node.js Windows Build Tools
 
 `DCJ:: You need to run this bit as admin so need some words about starting command prompt using right click etc`
+`DCJ:: Are these tools actually needed for a quickstart ? (as they take ages to install !!!)`
 
 Many Node.js modules used by Node-RED or installed nodes have binary components that will need compiling before they will work on Windows. To enable npm to compile binaries on the Windows platform, install the windows-build-tools module using the command:
 
@@ -58,6 +51,7 @@ If you wish to have the built-in Python v2.7 install exposed for use, use the co
 Installing Node-RED as a global module adds the command `node-red` to your system path.  Execute the following at the command prompt:
 
 `DCJ:: Do you need to be admin to do this step ???`
+`I think you do...  please confirm`
 
     npm install -g --unsafe-perm node-red
 

@@ -36,7 +36,7 @@ You should receive back output that looks similar to:
 #### 2. Install Node.js Windows Build Tools
 
 `DCJ:: You need to run this bit as admin so need some words about starting command prompt using right click etc`
-`DCJ:: Are these tools actually needed for a quickstart ? (as they take ages to install !!!)`
+`DCJ:: Are these tools actually needed for a quickstart ? (as they take ages to install - over 1000 secs !!!)`
 
 Many Node.js modules used by Node-RED or installed nodes have binary components that will need compiling before they will work on Windows. To enable npm to compile binaries on the Windows platform, install the windows-build-tools module using the command:
 

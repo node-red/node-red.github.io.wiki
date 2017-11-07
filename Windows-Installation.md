@@ -12,13 +12,7 @@ This page gives specific instructions on setting up Node-RED in a Microsoft Wind
 
 Download the latest 8.x LTS version of Node.js from the official [Node.js home page](https://nodejs.org/en/). It will offer you the best version for your system.
 
-Run the downloaded MSI file and accept the defaults.
-
-`DCJ:: is this reboot really necessary... uurgh`
-
-Reboot after installing Node.js to make sure that all of the environment variables are correctly picked up.
-
-`DCJ:: Tested: - you don't need to reboot IF you open the command prompt AFTER installation completes.`
+Run the downloaded MSI file and accept the defaults.  After installation completes, close any open command prompts and re-open to ensure environment variables are picked up.
 
 Once installed, open a command prompt and run the following command to ensure Node.js and npm are installed correctly:
 

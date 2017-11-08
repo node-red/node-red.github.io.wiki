@@ -8,8 +8,6 @@ This page gives specific instructions on setting up Node-RED in a Microsoft Wind
 
 #### 1. Install Node.js
 
-`DCJ:: Let's just test this on 8.9 LTS and then change wording to be just 8.x LTS - and then remove the notes below`
-
 Download the latest 8.x LTS version of Node.js from the official [Node.js home page](https://nodejs.org/en/). It will offer you the best version for your system.
 
 Run the downloaded MSI file and accept the defaults.  After installation completes, close any open command prompts and re-open to ensure environment variables are picked up.
@@ -18,7 +16,7 @@ Once installed, open a command prompt and run the following command to ensure No
 
     node --version; npm --version
 
-In Command Prompt:
+Using cmd:
 
     node --version && npm --version
 
@@ -27,47 +25,19 @@ You should receive back output that looks similar to:
     v8.9.0
     5.5.1
 
-#### 2. Install Node.js Windows Build Tools
-
-`DCJ:: Do you need to run this bit as admin so need some words about starting command prompt using right click etc`
-`DCJ:: Are these tools actually needed for a quickstart ? (as they take ages to install - over 1000 secs !!!)`
-
-Many Node.js modules used by Node-RED or installed nodes have binary components that will need compiling before they will work on Windows. To enable npm to compile binaries on the Windows platform, install the windows-build-tools module using the command:
-
-    npm install --global --production windows-build-tools
-
-`DCJ:: would a quick start user know why they would want this (python line below) ? should it be here ?`
-
-If you wish to have the built-in Python v2.7 install exposed for use, use the command:
-
-    npm install --global --production --add-python-to-path windows-build-tools
-
-#### 3. Install Node-RED
-
-`DCJ:: so you can install with or with admin...  Need to specify which - so user doesn't just use the window from the previous step...`
+#### 2. Install Node-RED
 
 Installing Node-RED as a global module adds the command `node-red` to your system path.  Execute the following at the command prompt:
 
     npm install -g --unsafe-perm node-red
 
-> <div class="doc-callout">
-> <em>Notes</em>: 
-> <ul>
-> <li>Not all Node.js modules will work under windows, check the install output carefully for any errors.</li>
-> <li>During the install some errors may be reported by the <code>node-gyp</code>
-> command. These are typically <em>non-fatal</em> errors and are related to optional dependencies
-> that require a compiler in order to build them. <b>Node-RED will work without these
-> optional dependencies</b>. If you get fatal errors, firstly check that you installed the <code>windows-build-tools</code> module (in step 2) and that you either restarted or logged out and back in first.</li>
-> </ul>
-> </div>
-
-#### 4. Run Node-RED
+#### 3. Run Node-RED
 
 Once installed, you are ready to [[run Node-RED|Running on Windows]].
 
 ### Alternative Installations on Windows
 
-In this section, we provide you with information on alternative ways to install Node.js and npm for running Node-RED on Windows.
+In this section, we provide you with information on alternative ways to install Node.js, npm and the Windows Build Tools needed to install some Nodes for Node-RED on Windows.
 
 > <div class="doc-callout">
 > <b>Note</b>: You should <em>not</em> use an administrative (AKA "elevated") command prompt unless specifically instructed to. You will very likely need to be quite familiar with command prompts as you learn about Node-RED and Node.js and it will be worth while reading some of the <a href="https://docs.microsoft.com/en-us/powershell/scripting/getting-started/fundamental/using-windows-powershell">Microsoft articles on PowerShell</a>. the <a href="http://powershelltutorial.net/">PowerShell Tutorial</a> and <a href="https://www.red-gate.com/simple-talk/sysadmin/powershell/powershell-one-liners-help,-syntax,-display-and--files/">PowerShell One-Liners</a> sites may also be helpful.
@@ -103,6 +73,26 @@ Node.js is installed into the `Program Files` folder as you would expect. Howeve
 
 Should you need to change the global file location, use the `npm --global config set prefix` command from a command prompt to change the location to somewhere accessible by the appropriate users. You will also need to change the global cache location with `npm config set cache <new cache location> --global`. Finally, change the `path` to use the new prefix location. You will need to log out or restart after this.
 
+#### Installing Node.js Windows Build Tools
+
+Many Node.js modules used by Node-RED or installed nodes have binary components that will need compiling before they will work on Windows. To enable npm to compile binaries on the Windows platform, install the windows-build-tools module using the command:
+
+    npm install --global --production windows-build-tools
+
+If you wish to have the built-in Python v2.7 install exposed for use, use the command:
+
+    npm install --global --production --add-python-to-path windows-build-tools
+
+> <div class="doc-callout">
+> <em>Notes</em>: 
+> <ul>
+> <li>Not all Node.js modules will work under windows, check the install output carefully for any errors.</li>
+> <li>During the install some errors may be reported by the <code>node-gyp</code>
+> command. These are typically <em>non-fatal</em> errors and are related to optional dependencies
+> that require a compiler in order to build them. <b>Node-RED will work without these
+> optional dependencies</b>. If you get fatal errors, firstly check that you installed the <code>windows-build-tools</code> module (in step 2) and that you either restarted or logged out and back in first.</li>
+> </ul>
+> </div>
 
 
 

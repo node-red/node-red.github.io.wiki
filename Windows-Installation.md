@@ -14,7 +14,11 @@ Download the latest 8.x LTS version of Node.js from the official [Node.js home p
 
 Run the downloaded MSI file and accept the defaults.  After installation completes, close any open command prompts and re-open to ensure environment variables are picked up.
 
-Once installed, open a command prompt and run the following command to ensure Node.js and npm are installed correctly:
+Once installed, open a command prompt and run the following command to ensure Node.js and npm are installed correctly.  Using Powershell:
+
+    node --version; npm --version
+
+In Command Prompt:
 
     node --version && npm --version
 
@@ -22,10 +26,6 @@ You should receive back output that looks similar to:
 
     v8.9.0
     5.5.1
-
-`DCJ:: Will the && syntax work if not in Powershell ??`
-
-`Tested: - actually it seems to work in command prompt - but NOT in powershell - please confirm`
 
 #### 2. Install Node.js Windows Build Tools
 

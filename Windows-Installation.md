@@ -4,13 +4,17 @@ This page gives specific instructions on setting up Node-RED in a Microsoft Wind
 > <em>Note</em>: Some of the following instructions mention the "command prompt". Where this is used, it refers to either the Windows cmd or PowerShell terminal shells. It is <a href="https://support.microsoft.com/en-us/help/4027690/windows-powershell-is-replacing-command-prompt">recommended to use PowerShell</a> on all newer versions of Windows as this gives you access to commands and folder names that are closer to those of Linux/Mac.
 > </div>
 
+`MAB - should use either the terminal or Powershell, but not both - commands are different`
+
 ### Quick Start
 
 #### 1. Install Node.js
 
 Download the latest 8.x LTS version of Node.js from the official [Node.js home page](https://nodejs.org/en/). It will offer you the best version for your system.
 
-Run the downloaded MSI file and accept the defaults.  After installation completes, close any open command prompts and re-open to ensure environment variables are picked up.
+Run the downloaded MSI file.  Installing Node.js requires local administrator rights; if you are not a local
+administrator, you will be prompted for an administrator password on install.  Accept the defaults when installing.  After installation completes, close any open command prompts and re-open to ensure new environment variables
+are picked up.
 
 Once installed, open a command prompt and run the following command to ensure Node.js and npm are installed correctly.  Using Powershell:
 
@@ -37,6 +41,8 @@ Once installed, you are ready to [[run Node-RED|Running on Windows]].
 
 ### Alternative Installations on Windows
 
+`MAB - do we need to log in and out, or just open another terminal?  Is this advanced information necessary to get going on Windows or should we move it to a section targeted to developers?`
+
 In this section, we provide you with information on alternative ways to install Node.js, npm and the Windows Build Tools needed to install some Nodes for Node-RED on Windows.
 
 > <div class="doc-callout">
@@ -61,7 +67,7 @@ There are two potentially useful alternatives to installing Node.js with the MSI
 
 #### npm on Windows
 
-When you install Node.js, you are also installing the npm package manager. You may see some Internet instructions that recommend installing later releases of npm than the one that comes with the Node.js release - this is **not** recommended as it is too easy to later end up with an incompatible version. Node.js releases are very regular and that is sufficient to keep npm updated.
+When you install Node.js, you are also installing the npm package manager. You may see some instructions on the web that recommend installing later releases of npm than the one that comes with the Node.js release.  This is **not** recommended as it is too easy to later end up with an incompatible version. Node.js releases are very regular and that is sufficient to keep npm updated.
 
 #### Changing the npm Global File Location
 
@@ -75,15 +81,18 @@ Node.js is installed into the `Program Files` folder as you would expect. Howeve
 
 Should you need to change the global file location, use the `npm --global config set prefix` command from a command prompt to change the location to somewhere accessible by the appropriate users. You will also need to change the global cache location with `npm config set cache <new cache location> --global`. Finally, change the `path` to use the new prefix location. You will need to log out or restart after this.
 
+`MAB - do we need to run in a command shell as an admin (https://technet.microsoft.com/en-gb/library/cc947813%28v=ws.10%29.aspx) to make these changes?`
+
 #### Installing Node.js Windows Build Tools
 
-Many Node.js modules used by Node-RED or installed nodes have binary components that will need compiling before they will work on Windows. To enable npm to compile binaries on the Windows platform, install the windows-build-tools module using the command:
+Many Node.js modules used by Node-RED or installed nodes have binary components that will need compiling before they will work on Windows. To enable npm to compile binaries on the Windows platform, install the windows-build-tools module using the [command prompt as an Administrator](https://technet.microsoft.com/en-gb/library/cc947813%28v=ws.10%29.aspx):
 
     npm install --global --production windows-build-tools
 
 If you wish to have the built-in Python v2.7 install exposed for use, use the command:
 
     npm install --global --production --add-python-to-path windows-build-tools
+
 
 > <div class="doc-callout">
 > <em>Notes</em>: 
@@ -96,7 +105,6 @@ If you wish to have the built-in Python v2.7 install exposed for use, use the co
 > </ul>
 > </div>
 
-`MAB - do we need to log in and out, or just open another terminal?`
 
 
 

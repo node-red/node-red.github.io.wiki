@@ -41,8 +41,6 @@ Once installed, you are ready to [[run Node-RED|Running on Windows]].
 
 ### Alternative Installations on Windows
 
-`MAB - Is this advanced information necessary to get going on Windows or should we move it to a section targeted to developers?`
-
 In this section, we provide you with information on alternative ways to install Node.js, npm and the Windows Build Tools needed to install some Nodes for Node-RED on Windows.
 
 > <div class="doc-callout">

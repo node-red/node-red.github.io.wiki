@@ -41,7 +41,7 @@ Once installed, you are ready to [[run Node-RED|Running on Windows]].
 
 ### Alternative Installations on Windows
 
-`MAB - do we need to log in and out, or just open another terminal?  Is this advanced information necessary to get going on Windows or should we move it to a section targeted to developers?`
+`MAB - Is this advanced information necessary to get going on Windows or should we move it to a section targeted to developers?`
 
 In this section, we provide you with information on alternative ways to install Node.js, npm and the Windows Build Tools needed to install some Nodes for Node-RED on Windows.
 
@@ -74,10 +74,10 @@ When you install Node.js, you are also installing the npm package manager. You m
 Node.js is installed into the `Program Files` folder as you would expect. However, if you install a global _package_ using `npm -g`, it is installed into the `%APPDATA%\npm` folder for the current user.  This is less than helpful if you are installing on a device with multiple user logins or on a server and installing using an admin login rather than the login of the user that will run Node application.
 
 > <div class="doc-callout">
-> <em>Note</em>: To see what a folder name like <code>%APPDATA%</code> translates to, you can simply type it into the address bar of the Windows File Explorer. Alternatively, in a command prompt, type the command <code>cd %APPDATA%</code>.
+> <em>Note</em>: To see what a folder name like <code>%APPDATA%</code> translates to, you can simply type it into the address bar of the Windows File Explorer. Alternatively, in a command prompt, type the command <code>cd %APPDATA%</code> using the Windows Terminal or <code>cd $Env:APPDATA</code> with Powershell.
 > </div>
 
-`MAB - cd %APPDATA% doesn't work in powershell.  Googled to find we need to do cd $ENV:APPDATA.  I think we should stick with powershell or cmd, but not both.`
+`MAB - cd %APPDATA% doesn't work in powershell.`
 
 Should you need to change the global file location, use the `npm --global config set prefix` command from a command prompt to change the location to somewhere accessible by the appropriate users. You will also need to change the global cache location with `npm config set cache <new cache location> --global`. Finally, change the `path` to use the new prefix location. You will need to log out or restart after this.
 
@@ -93,7 +93,6 @@ If you wish to have the built-in Python v2.7 install exposed for use, use the co
 
     npm install --global --production --add-python-to-path windows-build-tools
 
-
 > <div class="doc-callout">
 > <em>Notes</em>: 
 > <ul>
@@ -105,6 +104,7 @@ If you wish to have the built-in Python v2.7 install exposed for use, use the co
 > </ul>
 > </div>
 
+`MAB - can we just close and open a terminal window, or do we really need to login and out?`
 
 
 

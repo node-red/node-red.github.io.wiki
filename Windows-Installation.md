@@ -65,11 +65,13 @@ When you install Node.js, you are also installing the npm package manager. You m
 
 #### Changing the npm Global File Location
 
-Node.js is installed into the `Program Files` folder as you would expect. However, if you install a global _package_ using `npm -g`, it is installed into the `%AppData%\npm` folder for the current user.  This is less than helpful if you are installing on a device with multiple user logins or on a server and installing using an admin login rather than the login of the user that will run Node application.
+Node.js is installed into the `Program Files` folder as you would expect. However, if you install a global _package_ using `npm -g`, it is installed into the `%APPDATA%\npm` folder for the current user.  This is less than helpful if you are installing on a device with multiple user logins or on a server and installing using an admin login rather than the login of the user that will run Node application.
 
 > <div class="doc-callout">
 > <em>Note</em>: To see what a folder name like <code>%APPDATA%</code> translates to, you can simply type it into the address bar of the Windows File Explorer. Alternatively, in a command prompt, type the command <code>cd %APPDATA%</code>.
 > </div>
+
+`MAB - cd %APPDATA% doesn't work in powershell.  Googled to find we need to do cd $ENV:APPDATA.  I think we should stick with powershell or cmd, but not both.`
 
 Should you need to change the global file location, use the `npm --global config set prefix` command from a command prompt to change the location to somewhere accessible by the appropriate users. You will also need to change the global cache location with `npm config set cache <new cache location> --global`. Finally, change the `path` to use the new prefix location. You will need to log out or restart after this.
 
@@ -86,13 +88,15 @@ If you wish to have the built-in Python v2.7 install exposed for use, use the co
 > <div class="doc-callout">
 > <em>Notes</em>: 
 > <ul>
-> <li>Not all Node.js modules will work under windows, check the install output carefully for any errors.</li>
+> <li>Not all Node.js modules will work under Windows, check the install output carefully for any errors.</li>
 > <li>During the install some errors may be reported by the <code>node-gyp</code>
 > command. These are typically <em>non-fatal</em> errors and are related to optional dependencies
 > that require a compiler in order to build them. <b>Node-RED will work without these
-> optional dependencies</b>. If you get fatal errors, firstly check that you installed the <code>windows-build-tools</code> module (in step 2) and that you either restarted or logged out and back in first.</li>
+> optional dependencies</b>. If you get fatal errors, first check that you installed the <code>windows-build-tools</code> module and that you either restarted or logged out and back in first.</li>
 > </ul>
 > </div>
+
+`MAB - do we need to log in and out, or just open another terminal?`
 
 
 

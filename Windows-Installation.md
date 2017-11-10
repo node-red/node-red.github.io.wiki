@@ -4,8 +4,6 @@ This page gives specific instructions on setting up Node-RED in a Microsoft Wind
 > <em>Note</em>: Some of the following instructions mention the "command prompt". Where this is used, it refers to either the Windows cmd or PowerShell terminal shells. It is <a href="https://support.microsoft.com/en-us/help/4027690/windows-powershell-is-replacing-command-prompt">recommended to use PowerShell</a> on all newer versions of Windows as this gives you access to commands and folder names that are closer to those of Linux/Mac.
 > </div>
 
-`MAB - should use either the terminal or Powershell, but not both - commands are different`
-
 ### Quick Start
 
 #### 1. Install Node.js
@@ -75,11 +73,18 @@ Node.js is installed into the `Program Files` folder as you would expect. Howeve
 > <em>Note</em>: To see what a folder name like <code>%APPDATA%</code> translates to, you can simply type it into the address bar of the Windows File Explorer. Alternatively, in a command prompt, type the command <code>cd %APPDATA%</code> using the Windows Terminal or <code>cd $Env:APPDATA</code> with Powershell.
 > </div>
 
-`MAB - cd %APPDATA% doesn't work in powershell.`
+Should you need to change the global file location to somewhere accessible by other users, use the command
 
-Should you need to change the global file location, use the `npm --global config set prefix` command from a command prompt to change the location to somewhere accessible by the appropriate users. You will also need to change the global cache location with `npm config set cache <new cache location> --global`. Finally, change the `path` to use the new prefix location. You will need to log out or restart after this.
+    npm --global config set prefix 
 
-`MAB - do we need to run in a command shell as an admin (https://technet.microsoft.com/en-gb/library/cc947813%28v=ws.10%29.aspx) to make these changes?`
+You will also need to change the global cache location with:
+
+    npm config set cache <new cache location> --global
+
+Finally, change the `path` to use the new prefix location. You will need restart your command prompt after this.
+
+`MAB - do we need to run in a command shell as an admin (https://technet.microsoft.com/en-gb/library/cc947813%28v=ws.10%29.aspx) to make these changes?  I assume so if the location is to be accessible by all users`
+`MAB - I think the command is "npm config set prefix <new location>"?  Is the cache location the same?  Can we have a good example of where you would want to change your global file location to e.g. %PROGRAM_FILES%\npm?  Can we just punt on this and let people use stack overflow if they really need to do this? :-)`
 
 #### Installing Node.js Windows Build Tools
 
@@ -98,11 +103,8 @@ If you wish to have the built-in Python v2.7 install exposed for use, use the co
 > <li>During the install some errors may be reported by the <code>node-gyp</code>
 > command. These are typically <em>non-fatal</em> errors and are related to optional dependencies
 > that require a compiler in order to build them. <b>Node-RED will work without these
-> optional dependencies</b>. If you get fatal errors, first check that you installed the <code>windows-build-tools</code> module and that you either restarted or logged out and back in first.</li>
+> optional dependencies</b>. If you get fatal errors, first check that you installed the <code>windows-build-tools</code> module and that you have closed and opened your command prompt window.</li>
 > </ul>
 > </div>
-
-`MAB - can we just close and open a terminal window, or do we really need to login and out?`
-
 
 

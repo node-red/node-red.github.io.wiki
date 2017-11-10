@@ -84,7 +84,8 @@ You will also need to change the global cache location with:
 Finally, change the `path` to use the new prefix location. You will need restart your command prompt after this.
 
 `MAB - do we need to run in a command shell as an admin (https://technet.microsoft.com/en-gb/library/cc947813%28v=ws.10%29.aspx) to make these changes?  I assume so if the location is to be accessible by all users`
-`MAB - I think the command is "npm config set prefix <new location>"?  Is the cache location the same?  Can we have a good example of where you would want to change your global file location to e.g. %PROGRAM_FILES%\npm?  Can we just punt on this and let people use stack overflow if they really need to do this? :-)`
+
+`MAB - I think the command is "npm config set prefix <new location>"?  Is the cache location above the same?  Can we have a good example of where you would want to change your global file location to e.g. %PROGRAM_FILES%\npm?`
 
 #### Installing Node.js Windows Build Tools
 

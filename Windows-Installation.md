@@ -63,8 +63,7 @@ There are two potentially useful alternatives to installing Node.js with the MSI
 
 When you install Node.js, you are also installing the npm package manager. You may see some instructions on the web that recommend installing later releases of npm than the one that comes with the Node.js release.  This is **not** recommended as it is too easy to later end up with an incompatible version. Node.js releases are very regular and that is sufficient to keep npm updated.
 
-#### Changing the npm Global File Location
-`MAB - should this be called 'Sharing global packages between users' since this seems to be the problem it is trying to solve?`
+#### Sharing Global npm Packages between Users
 
 Node.js is installed into the `Program Files` folder as you would expect. However, if you install a global _package_ using `npm -g`, it is installed into the `$env:APPDATA\npm` folder (`%APPDATA%\npm` using cmd) for the **current** user.  This is less than helpful if you are installing on a device with multiple user logins or on a server and installing using an admin login rather than the login of the user that will run Node application.
 
@@ -74,7 +73,7 @@ Node.js is installed into the `Program Files` folder as you would expect. Howeve
 
 To fix this, either give permissions to the folder to other users and make sure that the folder is included in their `path` user environment variable. 
 
-Alternatively, change the global file location to somewhere accessible by other users. Use the following commands (using PowerShell) to do this. Make sure that you use the user that will be running Node-RED to make these changes.  For example, to change the location to `$env:ALLUSERSPROFILE\npmglobal`:
+Alternatively, change the global file location to somewhere accessible by other users. Make sure that you use the user that will be running Node-RED to make these changes.  For example, to change the location to `$env:ALLUSERSPROFILE\npmglobal` using PowerShell:
 
     mkdir $env:ALLUSERSPROFILE\npmglobal
     npm config set prefix $env:ALLUSERSPROFILE\npmglobal

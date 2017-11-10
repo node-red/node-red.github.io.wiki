@@ -35,6 +35,8 @@ Installing Node-RED as a global module adds the command `node-red` to your syste
 
 Once installed, you are ready to [[run Node-RED|Running on Windows]].
 
+***
+
 ### Alternative Installations on Windows
 
 In this section, we provide you with information on alternative ways to install Node.js, npm and the Windows Build Tools needed to install some Nodes for Node-RED on Windows.

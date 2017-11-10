@@ -64,6 +64,7 @@ There are two potentially useful alternatives to installing Node.js with the MSI
 When you install Node.js, you are also installing the npm package manager. You may see some instructions on the web that recommend installing later releases of npm than the one that comes with the Node.js release.  This is **not** recommended as it is too easy to later end up with an incompatible version. Node.js releases are very regular and that is sufficient to keep npm updated.
 
 #### Changing the npm Global File Location
+`MAB - should this be called 'Sharing global packages between users' since this seems to be the problem it is trying to solve?`
 
 Node.js is installed into the `Program Files` folder as you would expect. However, if you install a global _package_ using `npm -g`, it is installed into the `$env:APPDATA\npm` folder (`%APPDATA%\npm` using cmd) for the **current** user.  This is less than helpful if you are installing on a device with multiple user logins or on a server and installing using an admin login rather than the login of the user that will run Node application.
 
@@ -86,6 +87,8 @@ If using the above changes, you can add the new _prefix_ folder to the _Path_ Sy
 > <div class="doc-callout">
 > <em>Changing the Path Environment variable</em>: Type <code>environment</code> into the start menu or Cortana and choose "Edit Environment Variables".
 > </div>
+
+`MAB - not sure this should be a callout.  Can we just provide the commands to add to the path?`
 
 If you have multiple user profiles running Node-RED, check that the settings for the other users are correct.
 

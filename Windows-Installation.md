@@ -65,9 +65,9 @@ There are two potentially useful alternatives to installing Node.js with the MSI
 
 When you install Node.js, you are also installing the npm package manager. You may see some instructions on the web that recommend installing later releases of npm than the one that comes with the Node.js release.  This is **not** recommended as it is too easy to later end up with an incompatible version. Node.js releases are very regular and that is sufficient to keep npm updated.
 
-#### Sharing global npm packages between users
+#### Sharing Node-RED between Users
 
-Node.js is installed into the `Program Files` folder as you would expect. However, if you install a global _package_ using `npm -g`, it is installed into the `$env:APPDATA\npm` folder (`%APPDATA%\npm` using cmd) for the **current** user.  This is less than helpful if you are installing on a device with multiple user logins or on a server and installing using an admin login rather than the login of the user that will run Node application.
+Node.js is installed into the `Program Files` folder as you would expect. However, if you install a global _package_ like Node-RED using `npm -g`, it is installed into the `$env:APPDATA\npm` folder (`%APPDATA%\npm` using cmd) for the **current** user.  This is less than helpful if you are installing on a PC with multiple user logins or on a server and installing using an admin login rather than the login of the user that will run Node applications like Node-RED.
 
 > <div class="doc-callout">
 > <em>Note</em>: To see what a folder name like <code>%APPDATA%</code> translates to, you can simply type it into the address bar of the Windows File Explorer. Alternatively, in PowerShell, type the command <code>cd $Env:APPDATA</code>(<code>cd %APPDATA%</code> using cmd).
@@ -80,18 +80,14 @@ Alternatively, change the global file location to somewhere accessible by other 
     mkdir $env:ALLUSERSPROFILE\npmglobal
     npm config set prefix $env:ALLUSERSPROFILE\npmglobal
 
-If using the above changes, you can add the new _prefix_ folder to the _Path_ System variable and remove the old folder from the user Path variable as follows:
+You will then want to change the npm cache folder as well:
 
     mkdir $env:ALLUSERSPROFILE\npmglobal-cache
     npm config set cache $env:ALLUSERSPROFILE\npmglobal-cache --global
 
-> <div class="doc-callout">
-> <em>Changing the Path Environment variable</em>: Type <code>environment</code> into the start menu or Cortana and choose "Edit Environment Variables".
-> </div>
+If using the above changes, you can add the new _prefix_ folder to the _PATH_ System variable and remove the old folder from the user's Path variable.  To change the PATH Environment variable, type `environment` into the start menu or Cortana and choose _Edit Environment Variables_.
 
-`MAB - not sure this should be a callout.  Can we just provide the commands to add to the path?`
-
-If you have multiple user profiles running Node-RED, check that the settings for the other users are correct.
+For each of the users running Node-RED, check that the above settings for the other users are correct.
 
 #### Installing Node.js Windows Build Tools
 

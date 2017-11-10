@@ -14,13 +14,11 @@ Run the downloaded MSI file.  Installing Node.js requires local administrator ri
 administrator, you will be prompted for an administrator password on install.  Accept the defaults when installing.  After installation completes, close any open command prompts and re-open to ensure new environment variables
 are picked up.
 
-Once installed, open a command prompt and run the following command to ensure Node.js and npm are installed correctly.  Using Powershell:
+Once installed, open a command prompt and run the following command to ensure Node.js and npm are installed correctly. 
 
-    node --version; npm --version
+Using Powershell: `node --version; npm --version`
 
-Using cmd:
-
-    node --version && npm --version
+Using cmd: `node --version && npm --version`
 
 You should receive back output that looks similar to:
 
@@ -67,25 +65,27 @@ When you install Node.js, you are also installing the npm package manager. You m
 
 #### Changing the npm Global File Location
 
-Node.js is installed into the `Program Files` folder as you would expect. However, if you install a global _package_ using `npm -g`, it is installed into the `%APPDATA%\npm` folder for the current user.  This is less than helpful if you are installing on a device with multiple user logins or on a server and installing using an admin login rather than the login of the user that will run Node application.
+Node.js is installed into the `Program Files` folder as you would expect. However, if you install a global _package_ using `npm -g`, it is installed into the `$env:APPDATA\npm` folder (`%APPDATA%\npm` using cmd) for the **current** user.  This is less than helpful if you are installing on a device with multiple user logins or on a server and installing using an admin login rather than the login of the user that will run Node application.
 
 > <div class="doc-callout">
-> <em>Note</em>: To see what a folder name like <code>%APPDATA%</code> translates to, you can simply type it into the address bar of the Windows File Explorer. Alternatively, in a command prompt, type the command <code>cd %APPDATA%</code> using the Windows Terminal or <code>cd $Env:APPDATA</code> with Powershell.
+> <em>Note</em>: To see what a folder name like <code>%APPDATA%</code> translates to, you can simply type it into the address bar of the Windows File Explorer. Alternatively, in PowerShell, type the command <code>cd $Env:APPDATA</code>(<code>cd %APPDATA%</code> using cmd).
 > </div>
 
-Should you need to change the global file location to somewhere accessible by other users, use the command
+To fix this, either give permissions to the folder to other users and make sure that the folder is included in their `path` user environment variable. 
 
-    npm --global config set prefix 
+Alternatively, change the global file location to somewhere accessible by other users. Use the following commands (using PowerShell) to do this. Make sure that you use the user that will be running Node-RED to make these changes:
 
-You will also need to change the global cache location with:
+- `mkdir $env:ALLUSERSPROFILE\npmglobal`
+- `npm config set prefix $env:ALLUSERSPROFILE\npmglobal`
+- If using the above changes, you can add the new _prefix_ folder to the _Path_ System variable and remove the old folder from the user Path variable.
+- `mkdir $env:ALLUSERSPROFILE\npmglobal-cache`
+- `npm config set cache $env:ALLUSERSPROFILE\npmglobal-cache --global`
 
-    npm config set cache <new cache location> --global
+> <div class="doc-callout">
+> <em>Changing the Path Environment variable</em>: Type <code>environment</code> into the start menu or Cortana and choose "Edit Environment Variables".
+> </div>
 
-Finally, change the `path` to use the new prefix location. You will need restart your command prompt after this.
-
-`MAB - do we need to run in a command shell as an admin (https://technet.microsoft.com/en-gb/library/cc947813%28v=ws.10%29.aspx) to make these changes?  I assume so if the location is to be accessible by all users`
-
-`MAB - I think the command is "npm config set prefix <new location>"?  Is the cache location above the same?  Can we have a good example of where you would want to change your global file location to e.g. %PROGRAM_FILES%\npm?`
+If you have multiple user profiles running Node-RED, check that the settings for the other users are correct.
 
 #### Installing Node.js Windows Build Tools
 

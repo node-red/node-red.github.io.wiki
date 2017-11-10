@@ -73,13 +73,15 @@ Node.js is installed into the `Program Files` folder as you would expect. Howeve
 
 To fix this, either give permissions to the folder to other users and make sure that the folder is included in their `path` user environment variable. 
 
-Alternatively, change the global file location to somewhere accessible by other users. Use the following commands (using PowerShell) to do this. Make sure that you use the user that will be running Node-RED to make these changes:
+Alternatively, change the global file location to somewhere accessible by other users. Use the following commands (using PowerShell) to do this. Make sure that you use the user that will be running Node-RED to make these changes.  For example, to change the location to `$env:ALLUSERSPROFILE\npmglobal`:
 
-- `mkdir $env:ALLUSERSPROFILE\npmglobal`
-- `npm config set prefix $env:ALLUSERSPROFILE\npmglobal`
-- If using the above changes, you can add the new _prefix_ folder to the _Path_ System variable and remove the old folder from the user Path variable.
-- `mkdir $env:ALLUSERSPROFILE\npmglobal-cache`
-- `npm config set cache $env:ALLUSERSPROFILE\npmglobal-cache --global`
+    mkdir $env:ALLUSERSPROFILE\npmglobal
+    npm config set prefix $env:ALLUSERSPROFILE\npmglobal
+
+If using the above changes, you can add the new _prefix_ folder to the _Path_ System variable and remove the old folder from the user Path variable as follows:
+
+    mkdir $env:ALLUSERSPROFILE\npmglobal-cache
+    npm config set cache $env:ALLUSERSPROFILE\npmglobal-cache --global
 
 > <div class="doc-callout">
 > <em>Changing the Path Environment variable</em>: Type <code>environment</code> into the start menu or Cortana and choose "Edit Environment Variables".

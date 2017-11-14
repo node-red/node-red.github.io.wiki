@@ -110,7 +110,8 @@ If you wish to have the built-in Python v2.7 install exposed for use, use the co
 > </ul>
 > </div>
 
-### Running on Windows<a name="running"></a>
+<a name="running"></a>
+### Running on Windows
 
 Once installed, the simple way to run Node-RED is to use the `node-red` command in a command prompt:
 If you have installed Node-RED as a global npm package, you can use the node-red command:

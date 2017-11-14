@@ -33,7 +33,7 @@ Installing Node-RED as a global module adds the command `node-red` to your syste
 
 #### 3. Run Node-RED
 
-Once installed, you are ready to [run Node-RED](#running).
+Once installed, you are ready to [run Node-RED](#running-on-windows).
 
 ***
 
@@ -110,7 +110,6 @@ If you wish to have the built-in Python v2.7 install exposed for use, use the co
 > </ul>
 > </div>
 
-<a name="running"></a>
 ### Running on Windows
 
 Once installed, the simple way to run Node-RED is to use the `node-red` command in a command prompt:
@@ -133,6 +132,6 @@ If you want to use Windows as a production platform for Node-RED, you will want 
 1. Go to the start menu and type "task scheduler" and click on the result.
 1. Click on "Create Task..." in the right-hand menu. Follow the steps to create a new task.
 
-Make sure that you use the user login that you've used to set up and do the initial run of Node-RED. You can use an "At startup" trigger to always run Node-RED at system startup. Use the Action "Start a program" with details set to `C:\Users\<user>\AppData\Roaming\npm\node-red.cmd` (replace `<user>` with your actual user
+Make sure that you use the user login that you've used to set up and do the initial run of Node-RED. You can use an "At startup" trigger to always run Node-RED at system startup. Use the Action "Start a program" with details set to `C:\Users\<user>\AppData\Roaming\npm\node-red.cmd` (replacing `<user>` with your actual user name).
 
 You may wish to make sure that it only starts if the network is available. You may also wish to restart if the job fails. Perhaps restarting every minute but only 3 times - if it won't start by then, the error is fatal and will need some other intervention. You can check for failures by looking in the event log. If you want to access to the logs when running this way, you should amend the node-red.cmd file to redirect std and error outputs to a file (creating an alternative startup file would be better so that it isn't overwritten on updates).

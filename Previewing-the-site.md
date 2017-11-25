@@ -1,5 +1,3 @@
-### Previewing the site
-
 This site is a Github Pages site that uses [Jekyll](https://github.com/jekyll/jekyll) for static site generation.  To preview and test the site, first, make sure [Jekyll is installed](https://jekyllrb.com/docs/installation/).
 
 Clone the repository if you haven't already:

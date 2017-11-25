@@ -1,6 +1,6 @@
 This site is a Github Pages site that uses [Jekyll](https://github.com/jekyll/jekyll) for static site generation.  To preview and test the site, first, make sure [Jekyll is installed](https://jekyllrb.com/docs/installation/).
 
-Fork the repository so you can make change, commit them to your own repository and make pull requests.  Then clone the repository if you haven't already:
+Fork the repository so you can make changes, commit them to your own repository and make pull requests for review.  Then clone the repository if you haven't already:
 
     git clone https://github.com/{your-github}/node-red.github.io
 

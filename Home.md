@@ -21,7 +21,7 @@ To contribute documentation:
  5. Work with the community to move content from **work in progress** to a **complete** stage.
  6. Once the group agrees its complete, move your content to the [web site repository](https://github.com/node-red/node-red.github.io) and make a pull request for final review.  Once it's added to the web site, mark the content as **published**.
 
-> Note: If you are not familiar with git and github, others can probably help you get the changes into a pull request, just ask.  For more information on previewing the site locally see [[Testing the Site]].
+> Note: If you are not familiar with git and github, others can probably help you get the changes into a pull request, just ask.  For more information on previewing the site locally see [[Previewing the Site]].
 
 ### Documentation Pages
 

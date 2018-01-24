@@ -1,10 +1,11 @@
 Notes for improvements
 
 ## Testing Nodes
-Add more information on how to test nodes and provide a test harness.  There is a test helper for nodes in the main repowhich is reused by node-red-nodes repo that needs documenting and maybe exposing better.
+Add more information on how to test nodes and provide a test harness.  There is a test helper for nodes in the main repo which is reused by node-red-nodes repo that needs documenting and maybe exposing better.
 
 npm link can be a pain on Windows and with npm 5.  We should maybe suggest
 
-   npm install ../path/to/module
-
+```
+npm install ../path/to/module
+```
 

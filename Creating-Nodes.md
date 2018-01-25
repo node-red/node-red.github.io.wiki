@@ -8,4 +8,7 @@ npm link can be a pain on Windows and with npm 5.  We should maybe suggest
 ```
 npm install ../path/to/module
 ```
+Documentation: https://docs.npmjs.com/cli/install
+
+This creates a direct symlink to the node's npm module code. 
 

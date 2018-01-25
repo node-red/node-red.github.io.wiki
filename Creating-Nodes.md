@@ -12,3 +12,5 @@ Documentation: https://docs.npmjs.com/cli/install
 
 This creates a direct symlink to the node's npm module code. 
 
+For older versions of npm, we can document the direct/manual sym link approach on Windows, and Mac/linux.
+

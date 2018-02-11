@@ -1,5 +1,5 @@
 TODO:
-
+* Add windows specific instructions if needed.
 * Add more information on how to test nodes and provide a test harness.  There is a test helper for nodes in the main repo which is reused by node-red-nodes repo that needs documenting and maybe exposing better.
 
 ***
@@ -171,17 +171,11 @@ For example, if your node is located at `~/dev/node-red-contrib-lowercase` you w
 
 This creates a symbolic link to your node module project directory in the `node_modules` directory in the user directory so that Node-RED will discover the node when it starts. Any changes to the node's file can be picked up by simply restarting Node-RED.
 
-<div class="doc-callout">
-Notes:
-
-npm will add your module as a dependency in the `package.json` file located in your user directory.  To prevent this, use the npm `--no-save` option.
-
-If you are using an older version of node and npm, you can create a symbolic link manually to your project.  To do so:
+If you are using an older version of npm, you can create a symbolic link manually to your project.  To do so:
 
     cd ~/.node-red/node_modules
     ln -s ~/dev/node-red-contrib-lowercase .
 
-If you are using windows, ....?
+<div class="doc-callout">
+Note:  npm 5 will add your module as a dependency in the `package.json` file located in your user directory.  To prevent this, use the npm `--no-save` option.
 </div>
-
-

@@ -7,11 +7,11 @@ TODO:
 Nodes get created when a flow is deployed, they may send and receive some messages
 whilst the flow is running and they get deleted when the next flow is deployed.
 
-They consist of a pair of files; a JavaScript file that defines what the
+They typically consist of a pair of files; a JavaScript file that defines what the
 node does, and an html file that defines the node's properties, edit dialog and
 help text.
 
-A `package.json` file is to package it all together as an npm module.
+A `package.json` file is used to package it all together as an npm module.
 
  - [Creating a simple node](#creating-a-simple-node)
    - [package.json](#package-json)
@@ -24,7 +24,7 @@ A `package.json` file is to package it all together as an npm module.
 This example will show how to create a node that converts message payloads to
 all lower-case characters.
 
-Ensure you have the [recommended LTS version of Node.js](nodejs.org) installed on your system.  As of this writing this is version **LTS 8.x** which includes npm version 5.x.
+Ensure you have the recommended LTS version of Node.js installed on your system.  As of this writing this is version **LTS 8.x** which includes npm version 5.x.
 
 Create a directory where you will develop your code. Within that directory, create the following files:
 
@@ -176,6 +176,7 @@ If you are using an older version of npm, you can create a symbolic link manuall
     cd ~/.node-red/node_modules
     ln -s ~/dev/node-red-contrib-lowercase .
 
-> <div class="doc-callout">
+<div class="doc-callout">
 > Note:  npm 5 will add your module as a dependency in the `package.json` file located in your user directory.  To prevent this, use the npm `--no-save` option.
-> </div>
+>
+</div>

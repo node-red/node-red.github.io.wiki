@@ -2,11 +2,7 @@ TODO:
 
 * Add more information on how to test nodes and provide a test harness.  There is a test helper for nodes in the main repo which is reused by node-red-nodes repo that needs documenting and maybe exposing better.
 
----
-layout: docs
-toc: creating-nodes-toc.html
-title: Creating your first node
----
+***
 
 Nodes get created when a flow is deployed, they may send and receive some messages
 whilst the flow is running and they get deleted when the next flow is deployed.

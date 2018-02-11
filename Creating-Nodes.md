@@ -176,6 +176,6 @@ If you are using an older version of npm, you can create a symbolic link manuall
     cd ~/.node-red/node_modules
     ln -s ~/dev/node-red-contrib-lowercase .
 
-<div class="doc-callout">
-Note:  npm 5 will add your module as a dependency in the `package.json` file located in your user directory.  To prevent this, use the npm `--no-save` option.
-</div>
+> <div class="doc-callout">
+> Note:  npm 5 will add your module as a dependency in the `package.json` file located in your user directory.  To prevent this, use the npm `--no-save` option.
+> </div>

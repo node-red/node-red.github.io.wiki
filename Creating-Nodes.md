@@ -66,6 +66,7 @@ to the [packaging guide](packaging).
 <h4 id="lower-casejs"><i class="fa fa-file-o"></i> lower-case.js</h4>
 
 {% highlight javascript %}
+```
 module.exports = function(RED) {
     function LowerCaseNode(config) {
         RED.nodes.createNode(this,config);
@@ -77,6 +78,7 @@ module.exports = function(RED) {
     }
     RED.nodes.registerType("lower-case",LowerCaseNode);
 }
+```
 {% endhighlight %}
 
 The node is wrapped as a Node.js module. The module exports a function that gets called
@@ -107,6 +109,7 @@ For more information about the runtime part of the node, see [here](node-js).
 
 
 {% highlight html %}
+```
 <script type="text/javascript">
     RED.nodes.registerType('lower-case',{
         category: 'function',
@@ -133,6 +136,7 @@ For more information about the runtime part of the node, see [here](node-js).
 <script type="text/x-red" data-help-name="lower-case">
     <p>A simple node that converts the message payloads into all lower-case characters</p>
 </script>
+```
 {% endhighlight %}    
 
 A node's HTML file provides the following things:
@@ -156,15 +160,18 @@ To test a node module locally using npm 5.x, the `npm install` command can be us
 to develop the node in a local directory and have it linked into a local node-red
 install, as if it had been npm installed.
 
-In your node-red user directory, typically `~/.node-red` run: `npm install <location of node module>`.
+In your node-red user directory, typically `~/.node-red`, run:
 
-For example, if your node is located at `~/dev/work/node-red-contrib-lowercase` you would perform the following:
+    npm install <location of node module>
+
+For example, if your node is located at `~/dev/node-red-contrib-lowercase` you would perform the following:
 
     cd ~/.node-red
     npm install ~/dev/node-red-contrib-lowercase
 
 This creates a symbolic link to your node module project directory in the `node_modules` directory in the user directory so that Node-RED will discover the node when it starts. Any changes to the node's file can be picked up by simply restarting Node-RED.
 
+<div class="doc-callout">
 Notes:
 
 npm will add your module as a dependency in the `package.json` file located in your user directory.  To prevent this, use the npm `--no-save` option.
@@ -175,6 +182,6 @@ If you are using an older version of node and npm, you can create a symbolic lin
     ln -s ~/dev/node-red-contrib-lowercase .
 
 If you are using windows, ....?
-
+</div>
 
 

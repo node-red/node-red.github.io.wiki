@@ -165,7 +165,7 @@ For example, if your node is located at `~/dev/node-red-contrib-example-lower-ca
 
 This creates a symbolic link to your node module project directory in  `~/.node-red/node_modules` so that Node-RED will discover the node when it starts. Any changes to the node's file can be picked up by simply restarting Node-RED.
 
-If you are using an older version of npm, you can create a symbolic link manually to your project.  To do so:
+If you are using an older version of npm, you can create a symbolic link manually to your project.  For example:
 
     cd ~/.node-red/node_modules
     ln -s ~/dev/node-red-contrib-example-lower-case  .

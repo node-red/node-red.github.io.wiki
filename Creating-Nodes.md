@@ -173,3 +173,53 @@ If you are using an older version of npm, you can create a symbolic link manuall
 <div class="doc-callout">
 <em>Note</em>:  npm 5 will add your module as a dependency in the <code>package.json</code> file located in your user directory.  To prevent this, use the npm <code>--no-save</code> option.
 </div>
+
+### Unit Testing
+
+To support unit testing, the Node-RED team has created a npm module called `node-red-test-helper` (TBD) that provides a wrapper on the Node-RED runtime to make it easier to unit tests nodes.
+
+Using this wrapper, you can create test flows, and then assert that your node properties and output is working as expected.  For example, to add a unit test to the lower-case node you can add a `test` folder to your node module package containing a file called `_spec.js`
+
+<h4><i class="fa fa-file-o"></i> test/_spec.js</h4>
+
+```javascript
+var should = require("should");
+var helper = require("node-red-test-helper");
+var lowerNode = require("../lower-case.js");
+
+describe('lower-case Node', function () {
+
+  afterEach(function () {
+    helper.unload();
+  });
+
+  it('should be loaded', function (done) {
+    var flow = [{ id: "n1", type: "lower-case", name: "test name" }];
+    helper.load(lowerNode, flow, function () {
+      var n1 = helper.getNode("n1");
+      n1.should.have.property('name', 'test name');
+      done();
+    });
+  });
+
+  it('should make payload lower case', function (done) {
+    var flow = [{ id: "n1", type: "lower-case", name: "test name",wires:[["n2"]] },
+    { id: "n2", type: "helper" }];
+    helper.load(lowerNode, flow, function () {
+      var n2 = helper.getNode("n2");
+      var n1 = helper.getNode("n1");
+      n2.on("input", function (msg) {
+        msg.should.have.property('payload', 'uppercase');
+        done();
+      });
+      n1.receive({ payload: "UpperCase" });
+    });
+  });
+});
+```
+
+These tests check to see that the node is loaded into the runtime correctly, and that it correctly changes the payload to lower case as expected.
+
+Both tests load the node into the runtime using `helper.load` supplying the node under test and a test flow  The first checks that the node in the runtime has the correct name property.  The second test uses a helper node to check that the output from the node is, in fact, lower case.
+
+The helper module contains other examples of tests taken from the Node-RED core nodes.

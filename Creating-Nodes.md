@@ -1,5 +1,5 @@
 TODO:
-* Add windows specific instructions if needed.
+* <strike>Add windows specific npm instructions if needed.</strike>
 * Add more information on how to test nodes and provide a test harness.  There is a test helper for nodes in the main repo which is reused by node-red-nodes repo that needs documenting and maybe exposing better.
 
 ***
@@ -165,13 +165,27 @@ For example, if your node is located at `~/dev/node-red-contrib-example-lower-ca
 
 This creates a symbolic link to your node module project directory in  `~/.node-red/node_modules` so that Node-RED will discover the node when it starts. Any changes to the node's file can be picked up by simply restarting Node-RED.
 
-If you are using an older version of npm, you can create a symbolic link manually to your project.  For example on Mac or linux systems:
+> _on Windows, using **npm** 5.x or greater_:
+> 
+> ```
+> cd C:\Users\my_name\.node_red
+> npm install C:\Users\my_name\Documents\GitHub\node-red-contrib-example-lower-case
+> ```
+
+If you are using an older version of npm, you can create a symbolic link manually to your project.  For example, on Mac or linux systems:
 
     cd ~/.node-red/node_modules
     ln -s ~/dev/node-red-contrib-example-lower-case  .
 
+> _on Windows with older versions of npm, use **mklink** instead_:
+> 
+> ```
+> cd C:\Users\my_name\.node_red
+> mklink /D node_modules\node-red-contrib-example-lower-case C:\Users\my_name\Documents\GitHub\node-red-contrib-example-lower-case
+> ```
+
 <div class="doc-callout">
-<em>Note</em>:  npm 5 will add your module as a dependency in the <code>package.json</code> file located in your user directory.  To prevent this, use the npm <code>--no-save</code> option.
+<em>Note</em>:  npm 5 will add your module as a dependency in the <code>package.json</code> file located in your user directory.  If you want to prevent this, use the npm <code>--no-save</code> option.
 </div>
 
 ### Unit Testing

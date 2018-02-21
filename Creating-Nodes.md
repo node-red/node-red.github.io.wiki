@@ -1,8 +1,4 @@
-TODO:
-* <strike>Add windows specific npm instructions if needed.</strike>
-* <strike>Add more information on how to test nodes and provide a test harness.  There is a test helper for nodes in the main repo which is reused by node-red-nodes repo that needs documenting and maybe exposing better.</strike>
-
-***
+status: **complete** - waiting for pull request
 
 Nodes get created when a flow is deployed, they may send and receive some messages
 whilst the flow is running and they get deleted when the next flow is deployed.

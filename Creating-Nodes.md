@@ -177,12 +177,10 @@ If you are using an older version of npm, you can create a symbolic link manuall
     cd ~/.node-red/node_modules
     ln -s ~/dev/node-red-contrib-example-lower-case  .
 
-> _on Windows with older versions of npm, use **mklink** instead_:
-> 
-> ```
-> cd C:\Users\my_name\.node_red
-> mklink /D node_modules\node-red-contrib-example-lower-case C:\Users\my_name\Documents\GitHub\node-red-contrib-example-lower-case
-> ```
+on Windows with older versions of npm, use `mklink` instead:
+
+    cd C:\Users\my_name\.node_red
+    mklink /D node_modules\node-red-contrib-example-lower-case C:\Users\my_name\Documents\GitHub\node-red-contrib-example-lower-case
 
 <div class="doc-callout">
 <em>Note</em>:  npm 5 will add your module as a dependency in the <code>package.json</code> file located in your user directory.  If you want to prevent this, use the npm <code>--no-save</code> option.

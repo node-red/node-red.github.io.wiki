@@ -188,9 +188,9 @@ on Windows with older versions of npm, use `mklink` instead:
 
 ### Unit Testing
 
-To support unit testing, an npm module called [`node-red-test-helper`]() (TBD) can be used.  This module is a wrapper on the Node-RED runtime to make it easier to test nodes.
+To support unit testing, an npm module called [`node-red-node-test-helper`](https://www.npmjs.com/package/node-red-contrib-test-helper) can be used.  This module is a framework built on the Node-RED runtime to make it easier to test nodes.
 
-Using this wrapper, you can create test flows, and then assert that your node properties and output is working as expected.  For example, to add a unit test to the lower-case node you can add a `test` folder to your node module package containing a file called `_spec.js`
+Using this framework, you can create test flows, and then assert that your node properties and output is working as expected.  For example, to add a unit test to the lower-case node you can add a `test` folder to your node module package containing a file called `_spec.js`
 
 <h4><i class="fa fa-file-o"></i> test/_spec.js</h4>
 
@@ -234,4 +234,4 @@ These tests check to see that the node is loaded into the runtime correctly, and
 
 Both tests load the node into the runtime using `helper.load` supplying the node under test and a test flow  The first checks that the node in the runtime has the correct name property.  The second test uses a helper node to check that the output from the node is, in fact, lower case.
 
-The helper module contains other examples of tests taken from the Node-RED core nodes.  For more information on the helper module, see the [README]()
+The helper module contains other examples of tests taken from the Node-RED core nodes.  For more information on the helper module, see the associated README.

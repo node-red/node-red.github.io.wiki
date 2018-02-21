@@ -1,6 +1,6 @@
 TODO:
 * <strike>Add windows specific npm instructions if needed.</strike>
-* Add more information on how to test nodes and provide a test harness.  There is a test helper for nodes in the main repo which is reused by node-red-nodes repo that needs documenting and maybe exposing better.
+* <strike>Add more information on how to test nodes and provide a test harness.  There is a test helper for nodes in the main repo which is reused by node-red-nodes repo that needs documenting and maybe exposing better.</strike>
 
 ***
 

@@ -158,19 +158,15 @@ In your node-red user directory, typically `~/.node-red`, run:
 
     npm install <location of node module>
 
-For example, if your node is located at `~/dev/node-red-contrib-example-lower-case` you would type the following:
+For example, on Mac OS or linux, if your node is located at `~/dev/node-red-contrib-example-lower-case` you would type the following:
 
     cd ~/.node-red
     npm install ~/dev/node-red-contrib-example-lower-case
 
-This creates a symbolic link to your node module project directory in  `~/.node-red/node_modules` so that Node-RED will discover the node when it starts. Any changes to the node's file can be picked up by simply restarting Node-RED.
+This creates a symbolic link to your node module project directory in  `~/.node-red/node_modules` so that Node-RED will discover the node when it starts. Any changes to the node's file can be picked up by simply restarting Node-RED.  On Windows, again, using **npm** 5.x or greater:
 
-> _on Windows, using **npm** 5.x or greater_:
-> 
-> ```
-> cd C:\Users\my_name\.node_red
-> npm install C:\Users\my_name\Documents\GitHub\node-red-contrib-example-lower-case
-> ```
+    cd C:\Users\my_name\.node_red
+    npm install C:\Users\my_name\Documents\GitHub\node-red-contrib-example-lower-case
 
 If you are using an older version of npm, you can create a symbolic link manually to your project.  For example, on Mac or linux systems:
 

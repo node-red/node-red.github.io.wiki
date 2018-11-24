@@ -15,9 +15,9 @@ node-red-nodegen \<source file\> -> Automatically output files of original node 
 
 Using this tool enables automatic generation of the following files that make up an original node. For this reason, the node developer can drastically reduce the man-hours for node development.
 
-• Original node (the node's js file, html file, node icon file, and language file)
-• Files required to package an original node (README.md, package.json, LICENSE)
-• Test cases
+* Original node (the node's js file, html file, node icon file, and language file)
+* Files required to package an original node (README.md, package.json, LICENSE)
+* Test cases
 
 The latest information about the node generator can be obtained from the GitHub project for the node generator (https://github.com/node-red/node-red-nodegen).
 

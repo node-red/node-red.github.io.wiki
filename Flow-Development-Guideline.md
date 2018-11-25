@@ -156,7 +156,7 @@ Users who use this sub-flow enter a value (service name) used to identify the se
 The Swatch node in the sub-flow identifies the value of the service name stored in `msg.topic` and the subsequent service is executed.
 Describe the services and service names provided by the sub-flow in comments in the sub-flow.
 
-![Identifying service](https://github.com/node-red/node-red.github.io/wiki/images/reservation-service-identifier.png)
+![Identifying service](https://github.com/yunakata/node-red-guideline-images/raw/master/reservation-service-identifier.png)
 
 The following figure shows a flow for users who set up a conference and reserve seats.
 The above sub-flow is used by inserting, in `msg.topic` only the names of the services to be used.

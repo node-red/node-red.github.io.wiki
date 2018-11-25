@@ -32,7 +32,7 @@ For example, the MQTT output node references the `topic` property (`msg.topic`) 
 The following figure shows an example in which a bug occurs as a result of using the 'msg.topic' property in Function node proc1 as the storage destination of the data to be processed by the node.
 Although the topic name is set to "Building/Room1/temperature" at the MQTT sending node, the topic name becomes an unintended value ("hot" or "cool") and is sent.
 
-![Collision of property name](https://github.com/node-red/node-red.github.io/wiki/images/properties-collision.png)
+![Collision of property name](https://github.com/yunakata/node-red-guideline-images/raw/master/properties-collision.png)
 
 In particular, care is needed because nodes such as the MQTT node can set control of the node's functionality by the node settings displayed in the sidebar and also by settings specified in the `msg` object.
 In such nodes, the setting specified in the `msg` object has priority even if the setting is written in the sidebar.
@@ -42,7 +42,7 @@ Even if the design follows this policy, many pieces of data might be processed b
 Because no method mechanically checks dependencies of properties between nodes, users must understand the properties accessed by each node.
 The following figure shows an example of a problem that occurs when multiple nodes use the same property name in different processes.
 
-![Collision of property name](https://github.com/node-red/node-red.github.io/wiki/images/properties-collision2.png)
+![Collision of property name](https://github.com/yunakata/node-red-guideline-images/raw/master/properties-collision2.png)
 
 To make this problem easier to handle, design the flow structure so that the number of nodes in dependencies does not exceed the number of tabs.
 Then, make the flow in a tab as small as possible.
@@ -74,7 +74,7 @@ A Node-RED node can have multiple output ports, but can have only one input port
 
 More specifically, assign a tag for distinguishing the execution path to a property of each message and set a different tag value for each input path. In node processing, the processing for each message is selected by checking the tag value. To set tags, you can use a template node.
 
-![Identification of message type by tag](https://github.com/node-red/node-red.github.io/wiki/images/process-switch-by-tag.png)
+![Identification of message type by tag](https://github.com/yunakata/node-red-guideline-images/raw/master/process-switch-by-tag.png)
 
 This makes it possible for a node to which multiple types of messages are input to perform processing according to the message type.
 
@@ -87,7 +87,7 @@ In particular, note that the entire processing of Node-RED will stop when the me
 To avoid such problems, you can store the actual data in persistent storage outside Node-RED, and reference that data in messages.
 In a flow, configure the nodes so that they receive references and process the data that is on persistent storage.
 
-![Process of huge volume of data](https://github.com/node-red/node-red.github.io/wiki/images/pass-reference.png)
+![Process of huge volume of data](https://github.com/yunakata/node-red-guideline-images/raw/master/pass-reference.png)
 
 Because only references to data are passed in a flow, you cannot use nodes that expect the actual data.
 In particular, you might be unable to reuse the standard nodes prepared by Node-RED and the nodes and flows created by others for other purposes.
@@ -138,7 +138,7 @@ First, take a look at the following figure.
 The following figure shows a flow that manages a conference and seats, and a user who uses this flow sets up a conference and reserves seats.
 The two Function nodes represent the complex processing of setting up a conference and reserving seats, which is a series of many nodes in most cases.
 
-![Flow including interests of different users and developers](https://github.com/node-red/node-red.github.io/wiki/images/reservation-original.png)
+![Flow including interests of different users and developers](https://github.com/yunakata/node-red-guideline-images/raw/master/reservation-original.png)
 
 You can imagine two types of persons operating this flow.
 One type "uses" this flow to set up a conference and reserve seats. The other type is the developer of a system for managing conferences and seats.
@@ -149,7 +149,7 @@ In order to manage the conference and seats, the former users need to check the 
 Therefore, take a look at a flow using the Facade pattern shown in the following figure.
 The following figure shows a flow written by the developer of a system for managing conferences and seats.
 
-![Services of conference and seats reservation system](https://github.com/node-red/node-red.github.io/wiki/images/reservation-service.png)
+![Services of conference and seats reservation system](https://github.com/yunakata/node-red-guideline-images/raw/master/reservation-service.png)
 
 In this sub-flow, multiple services (five types in this case) related to managing conferences and seats are prepared.
 Users who use this sub-flow enter a value (service name) used to identify the service to be used, in the input `msg.topic` of the sub-flow.
@@ -161,7 +161,7 @@ Describe the services and service names provided by the sub-flow in comments in 
 The following figure shows a flow for users who set up a conference and reserve seats.
 The above sub-flow is used by inserting, in `msg.topic` only the names of the services to be used.
 
-![Flow using conference and seats reservation service](https://github.com/node-red/node-red.github.io/wiki/images/reservation-main.png)
+![Flow using conference and seats reservation service](https://github.com/yunakata/node-red-guideline-images/raw/master/reservation-main.png)
 
 That is, divide the flow and prepare an interface that serves as a window for one flow to be used from another flow.
 This is called a Facade pattern.

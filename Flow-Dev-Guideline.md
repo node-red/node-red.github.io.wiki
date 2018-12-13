@@ -2,20 +2,23 @@
 
 You can check the original contents at [HERE](https://github.com/node-red/node-red.github.io/wiki/Flow-Guideline-Contents).
 
+ - Designing a flow
+   - Designing messages
+     - Parameter that stores data shared between nodes
+     - Parameters that control the functionality of a unique node
+     - In a node to which multiple messages with different types are input, add tag information for identification to each message.
+     - Store a large amount of data in persistent storage outside Node-RED and reference the data.
+     - Processing depending on the order of arrival of messages
+ - Design pattern
+   - Pattern regarding the structure between flows
+     - Facade pattern
+
 # Designing a flow
 
 ## Designing messages
-
-<!-- 
-メッセージは、複数のノードに依存関係が生じる原因になりうる。
-そのため、他の開発者がフローを再利用する状況では、依存関係をrelaxさせるようなメッセージの設計が必要だ。
-そこで、メッセージの設計に関するガイドを記す。
--->
-
-* Overview and purpose of this chapter
-* Brief description of Node-RED objects
-* Necessity of making flow on the premise that other users will reuse
-* Proper design with understanding the structure of the flow
+Messages can cause dependencies on multiple nodes.
+Therefore, it is necessary to design messages that ralax dependencies when other developers reuse flows.
+This chapter propose a guide about what is proper designing message.
 
 ### Parameter that stores data shared between nodes
 

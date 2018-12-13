@@ -1,6 +1,6 @@
 **This page is for discussing about how to make Flow Dev Guideline.**
 
-> You can check the original contents at [HERE](https://github.com/node-red/node-red.github.io/wiki/Flow-Guideline-Contents).
+You can check the original contents at [HERE](https://github.com/node-red/node-red.github.io/wiki/Flow-Guideline-Contents).
 
 
 

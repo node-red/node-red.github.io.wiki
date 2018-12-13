@@ -6,6 +6,12 @@ You can check the original contents at [HERE](https://github.com/node-red/node-r
 
 ## Designing messages
 
+<!-- 
+メッセージは、複数のノードに依存関係が生じる原因になりうる。
+そのため、他の開発者がフローを再利用する状況では、依存関係をrelaxさせるようなメッセージの設計が必要だ。
+そこで、メッセージの設計に関するガイドを記す。
+-->
+
 * Overview and purpose of this chapter
 * Brief description of Node-RED objects
 * Necessity of making flow on the premise that other users will reuse

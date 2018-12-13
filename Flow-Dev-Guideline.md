@@ -54,6 +54,8 @@ context.set('messages', msgs);
 ```
 # Design pattern
 
+With only individual know-how, sometimes development may not progress well. This chapter introduce general design patterns by using the flow that registered in the template manager and seen by engineers of our company.
+
 ## Pattern regarding the structure between flows
 
 ### Facade pattern

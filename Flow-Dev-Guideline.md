@@ -16,9 +16,10 @@ You can check the original contents at [HERE](https://github.com/node-red/node-r
 # Designing a flow
 
 ## Designing messages
-Messages can cause dependencies on multiple nodes.
-Therefore, it is necessary to design messages that ralax dependencies when other developers reuse flows.
-This chapter propose a guide about what is proper designing message.
+
+Messages can cause dependencies between multiple nodes.
+For other developers to reuse flows, it is important to design messages so that dependencies get to be relaxed.
+Therefore, this chapter propose a guide about designing message.
 
 ### Parameter that stores data shared between nodes
 

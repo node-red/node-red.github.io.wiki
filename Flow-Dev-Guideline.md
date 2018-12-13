@@ -19,7 +19,7 @@ You can check the original contents at [HERE](https://github.com/node-red/node-r
 
 Messages can cause dependencies between multiple nodes.
 For other developers to reuse flows, it is important to design messages so that dependencies get to be relaxed.
-Therefore, this chapter propose a guide about designing message.
+Therefore, this chapter proposes a guide about designing message.
 
 ### Parameter that stores data shared between nodes
 

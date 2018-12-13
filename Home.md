@@ -1,6 +1,6 @@
 To help co-ordinate and develop content for the Node-RED documentation, this wiki is used to draft content we want to cover.
 
-Note that the Cookbook is managed [in a separate repository](https://github.com/node-red/cookbook.nodered.org).
+> Note that the Cookbook is managed [in a separate repository](https://github.com/node-red/cookbook.nodered.org).
 
 If you want to discuss any aspect of the documentation, come join us in the #docs channel on [slack](https://nodered.org/slack).
 

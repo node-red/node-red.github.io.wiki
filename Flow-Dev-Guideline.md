@@ -40,29 +40,29 @@ You can check the original contents at [HERE](https://github.com/node-red/node-r
 >      - Facade pattern
 >    - Pattern related to managing status
 
-#Making application with Node-RED
+# Making application with Node-RED
 
-##Components of Node-RED
+## Components of Node-RED
 
-#Style
+# Style
 
-##Align nodes
+## Align nodes
 
-##Naming rule
+## Naming rule
 
-##Using proper nodes
+## Using proper nodes
 
-##Universal nodes that are not recommended for heavy use
+## Universal nodes that are not recommended for heavy use
 
-##Changing icon
+## Changing icon
 
 # Designing a flow
 
-##Development process
+## Development process
 
-##Designing domain model
+## Designing domain model
 
-##Designing flow structure
+## Designing flow structure
 
 ## Designing messages
 
@@ -102,37 +102,37 @@ if(msgs.length === ...) {
 context.set('messages', msgs);
 ```
 
-#Implementing flow
+# Implementing flow
 
-##Collaboration between flows
+## Collaboration between flows
 
-##Implementing message
+## Implementing message
 
-##Managing environmental variables
+## Managing environmental variables
 
-##Managing status
+## Managing status
 
-##Flows that can have adverse effects
+## Flows that can have adverse effects
 
-#Improving readability and reusability
+# Improving readability and reusability
 
-##Comment
+## Comment
 
-##Error Handling
+## Error Handling
 
-##Refactoring
+## Refactoring
 
-#Development project
+# Development project
 
-##System and development environment
+## System and development environment
 
-##Managing flow
+## Managing flow
 
-#Responding to strict non-functional requirements
+# Responding to strict non-functional requirements
 
-##Precautions due to single thread
+## Precautions due to single thread
 
-##Sequential guarantee
+## Sequential guarantee
 
 # Design pattern
 
@@ -143,4 +143,4 @@ This chapter introduces general design patterns.
 
 ### Facade pattern
 
-##Pattern related to managing status
+## Pattern related to managing status

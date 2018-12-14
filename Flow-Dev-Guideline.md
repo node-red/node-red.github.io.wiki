@@ -161,7 +161,14 @@ Node-RED has high computability and can describe diverse processes concisely. Ho
 
 ## Error Handling
 
+Error handling is needed to handle errors in order to improve reliability. In Node-RED, error handling can be expressed in flow as with normal system. This chapter explains its implementation method and flow arrangement.
+
 ## Refactoring
+
+It is better to check the developed flow before presenting it to other developers or before making it into a template.
+1. Coding Style
+2. Flow implementation
+3. Readability and reusability
 
 # Development project
 

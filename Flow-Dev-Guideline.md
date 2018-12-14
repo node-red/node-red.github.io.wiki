@@ -21,7 +21,7 @@ You can check the original contents of **Designing messages** and **Design patte
 >      - Processing depending on the order of arrival of messages
 >  - [Implementation of flow](https://github.com/node-red/node-red.github.io/wiki/Flow-Dev-Guideline#implementation-of-flow)
 >    - Collaboration between flows
->    - Implementing message
+>    - Implementation of message
 >    - Managing environmental variables
 >    - Managing status
 >    - Flows that can have adverse effects

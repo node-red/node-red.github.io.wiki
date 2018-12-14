@@ -40,7 +40,29 @@ You can check the original contents at [HERE](https://github.com/node-red/node-r
 >      - Facade pattern
 >    - Pattern related to managing status
 
+#Making application with Node-RED
+
+##Components of Node-RED
+
+#Style
+
+##Align nodes
+
+##Naming rule
+
+##Using proper nodes
+
+##Universal nodes that are not recommended for heavy use
+
+##Changing icon
+
 # Designing a flow
+
+##Development process
+
+##Designing domain model
+
+##Designing flow structure
 
 ## Designing messages
 
@@ -79,6 +101,39 @@ if(msgs.length === ...) {
 }
 context.set('messages', msgs);
 ```
+
+#Implementing flow
+
+##Collaboration between flows
+
+##Implementing message
+
+##Managing environmental variables
+
+##Managing status
+
+##Flows that can have adverse effects
+
+#Improving readability and reusability
+
+##Comment
+
+##Error Handling
+
+##Refactoring
+
+#Development project
+
+##System and development environment
+
+##Managing flow
+
+#Responding to strict non-functional requirements
+
+##Precautions due to single thread
+
+##Sequential guarantee
+
 # Design pattern
 
 Well designed sample flows help development of flow, especially for Node-RED beginers.
@@ -87,3 +142,5 @@ This chapter introduces general design patterns.
 ## Pattern regarding the structure between flows
 
 ### Facade pattern
+
+##Pattern related to managing status

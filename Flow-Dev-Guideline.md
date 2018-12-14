@@ -120,7 +120,7 @@ context.set('messages', msgs);
 
 # Implementing flow
 
-## Collaboration between flows
+## Cooperation between flows
 
 ## Implementing message
 

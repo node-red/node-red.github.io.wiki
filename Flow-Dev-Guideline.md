@@ -14,11 +14,6 @@ You can check the original contents of **Designing messages** and **Design patte
 >    - Designing domain model
 >    - Designing flow structure
 >    - Designing messages
->      - Parameter that stores data shared between nodes
->      - Parameters that control the functionality of a unique node
->      - In a node to which multiple messages with different types are input, add tag information for identification to each message.
->      - Store a large amount of data in persistent storage outside Node-RED and reference the data.
->      - Processing depending on the order of arrival of messages
 >  - [Implementation of flow](https://github.com/node-red/node-red.github.io/wiki/Flow-Dev-Guideline#implementation-of-flow)
 >    - Collaboration between flows
 >    - Implementation of message

@@ -1,7 +1,7 @@
 **This page is for discussing about how to make Flow Dev Guideline.**
 
 You can check the original contents of **Designing messages** and **Design pattern** at [HERE](https://github.com/node-red/node-red.github.io/wiki/Flow-Guideline-Contents).
->  - Making application with Node-RED
+>  - [Making application with Node-RED](https://github.com/node-red/node-red.github.io/wiki/Flow-Dev-Guideline#making-application-with-node-red)
 >    - Components of Node-RED
 >  - Style
 >    - Align nodes

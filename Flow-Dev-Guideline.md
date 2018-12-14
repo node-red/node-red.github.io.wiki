@@ -148,11 +148,16 @@ recovery processing at error occurrence.This section describes the policy of sta
 
 Node-RED has high computability and can describe diverse processes concisely. However, due to its flexibility, it is also possible to describe a flow that can deplete execution engine resources, such as a flow that falls into an infinite loop, or a flow that does not end error processing forever, which can adversely affect the entire system. This chapter establishes certain principles in flow design.
 
-* designing Loop
+* Designing Loop
 
 # Improving readability and reusability
 
 ## Comment
+
+* Comment on tab
+* Comment on flow (Comment node)
+* Comment on subflow
+* Logging strategy
 
 ## Error Handling
 

@@ -123,10 +123,14 @@ context.set('messages', msgs);
 ## Cooperation between flows
 
 One service may be constructed by cooperation of a plurality of services. Therefore, in order to make the flow easier to use from other flows, it is better to make it possible to start by receiving the process with an HTTP request. And response is returned to the flow of the request source when the processing of the flow is completed.
+
 ## Implementation of message
+
+In message processing, messages to be sent can be newly generated, but there is a possibility that problems may occur due to the loss of properties contained in the input messages. Properties in the input message should also be kept in the output message.
 
 ## Managing environmental variables
 
+If you use the global context from various flows, it becomes difficult to identify the dependency part on the global context, and bugs tend to occur. Therefore, it is necessary to make it easier to see the portion where the operation of the global context is performed from the flow, and to minimize the dependence on the global context.
 ## Managing status
 
 ## Flows that can have adverse effects

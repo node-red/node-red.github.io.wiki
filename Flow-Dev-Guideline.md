@@ -48,9 +48,15 @@ You can check the original contents at [HERE](https://github.com/node-red/node-r
 
 ## Align nodes
 
+As the size of the application increases, the processing contents become complicated. It makes it hard to understand by other developers. Therefore, it is important to make the process easy to understand with better node alignment.
+
 ## Naming rule
 
+Name to nodes and tbas also affect readability and reusability of flows. This chapter present some examples useful for it.
+
 ## Using proper nodes
+
+If nodes are used for different purpose, there is a possibility of erroneously recognizing the flow. This chapter introduce how to representative nodes such as **Change, Switch, Template, Link, HTTP** for using these as the original role. 
 
 ## Universal nodes that are not recommended for heavy use
 

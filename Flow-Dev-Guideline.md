@@ -131,7 +131,18 @@ In message processing, messages to be sent can be newly generated, but there is 
 ## Managing environmental variables
 
 If you use the global context from various flows, it becomes difficult to identify the dependency part on the global context, and bugs tend to occur. Therefore, it is necessary to make it easier to see the portion where the operation of the global context is performed from the flow, and to minimize the dependence on the global context.
+
 ## Managing status
+
+It is necessary to manage the execution status of the program in the recovery process when an error  occur such as
+**calculation processing targeting multiple messages**,
+**sharing information among multiple nodes**,
+**process depending on Node-RED External status**,
+recovery processing at error occurrence.This section describes the policy of state management in such processing.
+
+>       Type of status
+>       Maintaining flow status
+>       Maintaining node status
 
 ## Flows that can have adverse effects
 

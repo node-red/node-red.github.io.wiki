@@ -140,11 +140,15 @@ It is necessary to manage the execution status of the program in the recovery pr
 **process depending on Node-RED External status**,
 recovery processing at error occurrence.This section describes the policy of state management in such processing.
 
->       Type of status
->       Maintaining flow status
->       Maintaining node status
+* Type of status
+* Maintaining flow status
+* Maintaining node status
 
 ## Flows that can have adverse effects
+
+Node-RED has high computability and can describe diverse processes concisely. However, due to its flexibility, it is also possible to describe a flow that can deplete execution engine resources, such as a flow that falls into an infinite loop, or a flow that does not end error processing forever, which can adversely affect the entire system. This chapter establishes certain principles in flow design.
+
+* designing Loop
 
 # Improving readability and reusability
 

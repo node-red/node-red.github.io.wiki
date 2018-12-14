@@ -118,11 +118,12 @@ if(msgs.length === ...) {
 context.set('messages', msgs);
 ```
 
-# Implementing flow
+# Implementation of flow
 
 ## Cooperation between flows
 
-## Implementing message
+One service may be constructed by cooperation of a plurality of services. Therefore, in order to make the flow easier to use from other flows, it is better to make it possible to start by receiving the process with an HTTP request. And response is returned to the flow of the request source when the processing of the flow is completed.
+## Implementation of message
 
 ## Managing environmental variables
 

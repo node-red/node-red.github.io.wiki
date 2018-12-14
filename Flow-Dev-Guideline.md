@@ -172,7 +172,14 @@ It is better to check the developed flow before presenting it to other developer
 
 # Development project
 
+In general system development, it is common to develop with established rules about such as unification of terms, code structure, development environment and procedure to improve development efficiency. This chapter explain the project management when developing flows with multiple people.
+
 ## System and development environment
+
+### Launching project
+### Configuration of development environment
+### Procedure of developing
+### Process of release
 
 ## Managing flow
 

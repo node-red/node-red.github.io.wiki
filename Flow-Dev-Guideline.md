@@ -180,6 +180,10 @@ In general system development, it is common to develop with established rules ab
 
 # Responding to strict non-functional requirements
 
+Node-RED is not a platform for developing and executing application with strict non-functional requirements such as security.
+However, there are cases that it is necessary to satisfy high level non-functional requirements.
+This chapter explain techniques and others to satisfy non-functional requirements.
+
 ## Precautions due to single thread
 
 ## Sequential guarantee

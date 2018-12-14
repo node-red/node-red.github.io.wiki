@@ -64,7 +64,7 @@ If nodes are used for different purpose, there is a possibility of erroneously r
 
 ## Changing icon
 
-When nodes of the same kind are in the flow, it is difficult to distinguish nodes. But, it can be solved by designating different icons for each node. This chapter introduce the procedure for changing the icon and some Use Cases. 
+When the same kind nodes are in the flow, it is difficult to distinguish nodes. But, it can be solved by designating different icons for each node. This chapter introduce the procedure for changing the icon and some Use Cases. 
 
 # Designing a flow
 

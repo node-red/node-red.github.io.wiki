@@ -70,9 +70,15 @@ When the same kind nodes are in the flow, it is difficult to distinguish nodes. 
 
 ## Development process
 
+When develop a flow has complicated logic, it is better to design and develop strategically.
+
 ## Designing domain model
 
+As the volume of the tab increases, the division of processing becomes ambiguous. If the flow is intended to be reused, it is necessary to decide processing contents and scale of one tab before implementation. For that reason, it is better to organize what kind of things, people, work, rules are in the target domain of the application, and what relation it has.
+
 ## Designing flow structure
+
+After designing the domain model, consider the structure of the flow that reflects it.
 
 ## Designing messages
 

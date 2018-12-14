@@ -60,7 +60,11 @@ If nodes are used for different purpose, there is a possibility of erroneously r
 
 ## Universal nodes that are not recommended for heavy use
 
+**Function** node and **Exec** node may be easy to use for skilled developers because they can write down JavaScript or command directly. However, heavy using of these make contents of the flow hard to understand unless some one check the each node. This chapter is a caution to prevent about it.
+
 ## Changing icon
+
+When nodes of the same kind are in the flow, it is difficult to distinguish nodes. But, it can be solved by designating different icons for each node. This chapter introduce the procedure for changing the icon and some Use Cases. 
 
 # Designing a flow
 

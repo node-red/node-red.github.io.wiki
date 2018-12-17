@@ -2,30 +2,30 @@ This page is for discussing about how to make Node Dev Guideline.
 
 You can check the original contents at [HERE](https://github.com/node-red/node-red.github.io/wiki/Node-Guideline-Contents).
 
-> - Introduction
+> - [Introduction](https://github.com/node-red/node-red.github.io/wiki/Node-Dev-Guideline#introduction)
 >   - Purpose of node development and correspondence of this guideline
 >   - Terms
-> - Designing
+> - [Designing](https://github.com/node-red/node-red.github.io/wiki/Node-Dev-Guideline#designing)
 >   - Policy for designing original nodes
-> - Coding
+> - [Coding](https://github.com/node-red/node-red.github.io/wiki/Node-Dev-Guideline#coding)
 >   - Official documentation of Node-RED
 >   - Procedure of development
 >   - Describing code
-> - Style
+> - [Style](https://github.com/node-red/node-red.github.io/wiki/Node-Dev-Guideline#style)
 >   - Official documentation of Node-RED
 >   - Naming rule
 >   - Design
-> - Improving quality
+> - [Improving quality](https://github.com/node-red/node-red.github.io/wiki/Node-Dev-Guideline#improving-quality)
 >   - Test
 >   - How to run the test
 >   - Static analysis
 >   - Manual test with operatig Node-RED
 >   - Automated test with test code
 >   - Original test items of node development
-> - Security and anonymity
+> - [Security and anonymity](https://github.com/node-red/node-red.github.io/wiki/Node-Dev-Guideline#security-and-anonymity)
 >   - How to write credential information
 >   - How to code obfuscation
-> - Appendix
+> - [Appendix](https://github.com/node-red/node-red.github.io/wiki/Node-Dev-Guideline#appendix)
 >   - Tips and Notes
 >   - Creating node definitions for Node-RED (node generator)
 

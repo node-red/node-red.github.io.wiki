@@ -43,6 +43,8 @@ There is possiblity that standard nodes of Node-RED can not deal with every use 
 
 # Designing
 
+This chapter explain the policy of designing nodes for developers who make original node.
+
 ## Policy for designing original nodes
 
 ### Designing related group of nodes
@@ -59,9 +61,28 @@ There is possiblity that standard nodes of Node-RED can not deal with every use 
 
 ## Official documentation of Node-RED
 
+Firstly, there are documents about how to create a new node in the Node-RED official site.
+Therefore, the page should be given preference.
+
 ## Procedure of development
 
-## Describing code
+1. Designing interface
+2. Writing code
+3. Test
+4. Multilingualization
+5. Packaging
+
+## Writing a code
+
+### Packaging
+
+### HTML code
+
+### JavaScript code
+
+### node-generator
+
+Creating a simple node or template of node could be easy for using node-generator.
 
 # Style
 

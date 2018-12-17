@@ -26,7 +26,7 @@ You can check the original contents at [HERE](https://github.com/node-red/node-r
 >   - How to write credential information
 >   - How to code obfuscation
 > - Appendix
->   - Tips and Something should not do
+>   - Tips and Notes
 >   - Node-RED nodegen
 
 # Introduction
@@ -77,7 +77,7 @@ You can check the original contents at [HERE](https://github.com/node-red/node-r
 
 # Appendix
 
-## Tips and Something you should not do
+## Tips and Notes
 
 ## Node-RED nodegen
 

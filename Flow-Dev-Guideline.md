@@ -32,7 +32,6 @@ You can check the original contents of **Designing messages** and **Design patte
 >    - Sequential duarantee
 >  - [Design pattern](https://github.com/node-red/node-red.github.io/wiki/Flow-Dev-Guideline#design-pattern)
 >    - Pattern regarding the structure between flows
->      - Facade pattern
 >    - Pattern related to managing status
 
 # Making application with Node-RED

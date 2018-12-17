@@ -31,7 +31,13 @@ You can check the original contents at [HERE](https://github.com/node-red/node-r
 
 # Introduction
 
+There is possiblity that standard nodes of Node-RED can not deal with every use case. Node-RED allows users to develop their own original nodes. This guideline explains guideline and precautions for developing nodes.
+
 ## Purpose of node development and correspondence of this guideline
+
+### Reuse and share general-purpose processing logic
+
+### How to use the system by Node-RED
 
 ## Terms
 

@@ -61,7 +61,7 @@ This chapter explain the policy of designing nodes for developers who make origi
 
 ## Official documentation of Node-RED
 
-Firstly, there are documents about how to create a new node in the Node-RED official site.
+Firstly, there are documents about how to create a new node in the [Node-RED official site](https://nodered.org/docs/creating-nodes/).
 Therefore, the page should be given preference.
 
 ## Procedure of development
@@ -86,15 +86,34 @@ Creating a simple node or template of node could be easy for using node-generato
 
 # Style
 
-The appearance of the node is explained in [Node appearance](https://nodered.org/docs/creating-nodes/appearance).
+The looks of nodes such as node's name, color, and icon affect the readability of the flow. This chapter give some tips to developers when they create multiple nodes.
 
 ## Official documentation of Node-RED
 
+The appearance of the node is explained in [Node appearance](https://nodered.org/docs/creating-nodes/appearance).
+Therefore, the page should be given preference.
+
 ## Naming rule
+
+### Basic policy
+
+### Node's name
+
+### Category's classification and name
+
+### Combination of category's name and node's name
 
 ## Design
 
+### Node's icon
+
+### Node's color
+
+### Items that users can change
+
 # Improving quality
+
+It is important to ensure the quality of it, because node could be used in every flow, and the quality of the node influences the quality of the flow. Therefore, this chapter explain about tests as quality improvement.
 
 ## Test
 
@@ -110,6 +129,10 @@ The appearance of the node is explained in [Node appearance](https://nodered.org
 
 # Security and anonymity
 
+If the developer includes the credential information in the flow data as the property value of the node, the credential information is shared with other people when sharing the flow. And it could cause an unintended operation.
+Also, when place the developed node in the repository, the contents of the source code could ve read by others.
+This chapter describes about handling of credential information and a method of code obfuscation to prevent these bad events.
+
 ## How to write credential information
 
 ## How to code obfuscation
@@ -117,6 +140,14 @@ The appearance of the node is explained in [Node appearance](https://nodered.org
 # Appendix
 
 ## Tips and Notes
+
+* Make state of the node can be grasped from the workspace
+* Do not implement a server feature(Web server, etc.)
+* If you need establishing a session with another server, do not discard the message arrived before establishing it
+* Do not embed personal information
+* Group the related function group of the original node into one node
+* Do not assume the execution order of nodes
+* Do not perform sequential processing for a long time in the node
 
 ## Creating node definitions for Node-RED (node generator)
 

@@ -1,6 +1,6 @@
 This page is for discussing about how to make Node Dev Guideline.
 
-You can check the original contents of Creating node definitions for Node-RED (node generator) at [HERE](https://github.com/node-red/node-red.github.io/wiki/Node-Guideline-Contents).
+You can check the original contents of **Creating node definitions for Node-RED (node generator)** at [HERE](https://github.com/node-red/node-red.github.io/wiki/Node-Guideline-Contents).
 
 > - [Introduction](https://github.com/node-red/node-red.github.io/wiki/Node-Dev-Guideline#introduction)
 >   - Purpose of node development and correspondence of this guideline

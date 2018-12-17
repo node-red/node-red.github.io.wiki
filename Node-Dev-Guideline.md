@@ -45,6 +45,16 @@ There is possiblity that standard nodes of Node-RED can not deal with every use 
 
 ## Policy for designing original nodes
 
+### Designing related group of nodes
+
+### Node definition
+
+### Node setting
+
+### Designing node functions
+
+### Design of non-functional requirement
+
 # Coding
 
 ## Official documentation of Node-RED

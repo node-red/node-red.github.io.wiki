@@ -27,7 +27,7 @@ You can check the original contents at [HERE](https://github.com/node-red/node-r
 >   - How to code obfuscation
 > - Appendix
 >   - Tips and Notes
->   - Node-RED nodegen
+>   - Creating node definitions for Node-RED (node generator)
 
 # Introduction
 
@@ -78,8 +78,6 @@ You can check the original contents at [HERE](https://github.com/node-red/node-r
 # Appendix
 
 ## Tips and Notes
-
-## Node-RED nodegen
 
 ## Creating node definitions for Node-RED (node generator)
 

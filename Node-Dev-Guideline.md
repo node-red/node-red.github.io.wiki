@@ -86,6 +86,8 @@ Creating a simple node or template of node could be easy for using node-generato
 
 # Style
 
+The appearance of the node is explained in [Node appearance](https://nodered.org/docs/creating-nodes/appearance).
+
 ## Official documentation of Node-RED
 
 ## Naming rule

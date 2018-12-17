@@ -29,57 +29,57 @@ You can check the original contents at [HERE](https://github.com/node-red/node-r
 >   - Tips and Something should not do
 >   - Node-RED nodegen
 
-#Introduction
+# Introduction
 
-##Purpose of node development and correspondence of this guideline
+## Purpose of node development and correspondence of this guideline
 
-##Terms
+## Terms
 
-#Designing
+# Designing
 
-#Policy for designing original nodes
+## Policy for designing original nodes
 
-#Coding
+# Coding
 
-##Official documentation of Node-RED
+## Official documentation of Node-RED
 
-##Procedure of development
+## Procedure of development
 
-##Describing code
+## Describing code
 
-#Style
+# Style
 
-##Official documentation of Node-RED
+## Official documentation of Node-RED
 
-##Naming rule
+## Naming rule
 
-##Design
+## Design
 
-#Improving quality
+# Improving quality
 
-##Test
+## Test
 
-##How to run the test
+## How to run the test
 
-##Static analysis
+## Static analysis
 
-##Manual test with operatig Node-RED
+## Manual test with operatig Node-RED
 
-##Automated test with test code
+## Automated test with test code
 
-##Original test items of node development
+## Original test items of node development
 
-#Security and anonymity
+# Security and anonymity
 
-##How to write credential information
+## How to write credential information
 
-##How to code obfuscation
+## How to code obfuscation
 
-#Appendix
+# Appendix
 
-##Tips and Something should not do
+## Tips and Something you should not do
 
-##Node-RED nodegen
+## Node-RED nodegen
 
 ## Creating node definitions for Node-RED (node generator)
 

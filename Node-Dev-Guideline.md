@@ -2,6 +2,33 @@ This page is for discussing about how to make Node Dev Guideline.
 
 You can check the original contents at [HERE](https://github.com/node-red/node-red.github.io/wiki/Node-Guideline-Contents).
 
+>- Introduction
+>  - Purpose of node development and correspondence of this guideline
+>  - Terms
+>- Designing
+>  - Policy for designing original nodes
+>- Coding
+>  - Official documentation of Node-RED
+>  - Procedure of development
+>  - Describing code
+>- Style
+>  - Official documentation of Node-RED
+>  - Naming rule
+>  - Design
+>- Improving quality
+>  - Test
+>  - How to run the test
+>  - Static analysis
+>  - Manual test with operatig Node-RED
+>  - Automated test with test code
+>  - Original test items of node development
+>- Security and anonymity
+>  - How to write credential information
+>  - How to code obfuscation
+>- Appendix
+>  - Tips and Something should not do
+>  - Node-RED nodegen
+
 # Creating an original node
 
 ## Creating node definitions for Node-RED (node generator)

@@ -94,12 +94,16 @@ The appearance of the node is explained in [Node appearance](https://nodered.org
 But, I think that it is neccessary to add the contents about rule of naming node because it is not on the official website. 
 
 ## Naming rule
-<!-- 
-When categories and nodes have similar name as ones nodes made by other developers, we can not distinguish each other.
-In addition, uniqueness is neccessary if category and node  
-When names of categories and nodes are the same as nodes made by other developers, we can not distinguish each other. Therefore, uniqueness is required if a category and a node overlap.Also, the visibility will be lowered if the name is too long.  
-This section explain guidelines for naming convention considering about these problem.
- -->
+
+If categories name and node name is similar to ones made by other developers, it is difficult for other users to distinguish them.
+If the category name or node name of your node is exactly the same as that of other developers, one of them will not be displayed on the palette.
+Therefore, these names need to be sufficiently unique.
+
+Also, too long names reduce visibility.
+
+This section describes guidelines for naming conventions for these problems.
+
+
 ### Basic policy
 
 ### Node's name

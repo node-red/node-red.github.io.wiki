@@ -95,7 +95,7 @@ But, I think that it is neccessary to add the contents about rule of naming node
 
 ## Naming rule
 
-If categories name and node name is similar to ones made by other developers, it is difficult for other users to distinguish them.
+When categories name and node name is similar to ones made by other developers, it is difficult for other users to distinguish them.
 If the category name or node name of your node is exactly the same as that of other developers, one of them will not be displayed on the palette.
 Therefore, these names need to be sufficiently unique.
 

@@ -95,6 +95,10 @@ But, I think that it is neccessary to add the contents about rule of naming node
 
 ## Naming rule
 
+When names of categories and nodes similar to nodes made by other communiites, we can not distinguish each other. Therefore, uniqueness is required if a categofy and a node overlap, only one node is displayed or only a node is displayed.  
+Also, the visibility will be lowered if the name is too long.  
+This section explain guidelines for naming convention considering about these problem.
+
 ### Basic policy
 
 ### Node's name

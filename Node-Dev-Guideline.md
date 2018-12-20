@@ -91,7 +91,7 @@ The looks of nodes such as node's name, color, and icon affect the readability o
 ## Official documentation of Node-RED
 
 The appearance of the node is explained in [Node appearance](https://nodered.org/docs/creating-nodes/appearance).
-Therefore, the page should be given preference.
+But, I think that it is neccessary to add the contents about rule of naming node because it is not on the official website. 
 
 ## Naming rule
 

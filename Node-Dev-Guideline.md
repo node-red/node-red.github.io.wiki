@@ -43,10 +43,10 @@ There is possiblity that standard nodes of Node-RED can not deal with every use 
 
 | **Terms**                | **Meaning**                                                                                                |
 |:------------------------------|:--------------------------------------------------------------------------------------------------------|
-| 独自ノード                    | Original node A node that performs generally useful process logic.                                 |
+| Original node                    | Original node A node that performs generally useful process logic.                                 |
 | ELN (External Link Node)      | A node for operating EFE on Node-RED. |
 | EFE (External Flow Engine)    | A system that prepared interface for receive the process order from Node-RED.                           |
-| 独自システム              | A system that used by users on Node-RED independently.                                             |
+| Original system              | A system that used by users on Node-RED independently.                                             |
 
 # Designing
 

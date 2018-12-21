@@ -41,7 +41,7 @@ There is possiblity that standard nodes of Node-RED can not deal with every use 
 
 ## Terms
 
-| **略語・用語**                | **意味**                                                                                                |
+| **Terms**                | **Meaning**                                                                                                |
 |:------------------------------|:--------------------------------------------------------------------------------------------------------|
 | 独自ノード                    | Original node A node that performs generally useful process logic.                                 |
 | ELN (External Link Node)      | A node for operating EFE on Node-RED. |

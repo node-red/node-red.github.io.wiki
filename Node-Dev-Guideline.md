@@ -56,13 +56,23 @@ This chapter explain the policy of designing nodes for developers who make origi
 
 ### Designing related group of nodes
 
+Tips about creating multiple nodes having similar functions to make flow developers can use nodes easily.
+
 ### Node definition
+
+Categories, icons, and colors are important for improving readability when creating nodes.
 
 ### Node setting
 
+Define the setting interface of the node. It is desirable not to make the node setting too complicated. The default setting should be the setting that is commonly used.
+
 ### Designing node functions
 
+Designing input / output, interface, function, error handling
+
 ### Design of non-functional requirement
+
+Designing performance, resource, security, reliability
 
 # Coding
 

@@ -4,7 +4,6 @@ You can check the original contents of **Creating node definitions for Node-RED 
 
 > - [Introduction](https://github.com/node-red/node-red.github.io/wiki/Node-Dev-Guideline#introduction)
 >   - Purpose of node development and correspondence of this guideline
->   - Terms
 > - [Designing](https://github.com/node-red/node-red.github.io/wiki/Node-Dev-Guideline#designing)
 >   - Policy for designing original nodes
 > - [Coding](https://github.com/node-red/node-red.github.io/wiki/Node-Dev-Guideline#coding)
@@ -38,15 +37,6 @@ There is possiblity that standard nodes of Node-RED can not deal with every use 
 ### Reuse and share general-purpose processing logic
 
 ### How to use the system by Node-RED
-
-## Terms
-
-| **Terms**                | **Meaning**                                                                                                |
-|:------------------------------|:--------------------------------------------------------------------------------------------------------|
-| Original node                    | Original node A node that performs generally useful process logic.                                 |
-| ELN (External Link Node)      | A node for operating EFE on Node-RED. |
-| EFE (External Flow Engine)    | A system that prepared interface for receive the process order from Node-RED.                           |
-| Original system              | A system that used by users on Node-RED independently.                                             |
 
 # Designing
 

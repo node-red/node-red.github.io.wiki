@@ -1,4 +1,6 @@
 This page is for discussing about how to make Node Dev Guideline.
+This page covers what will be added to the Node-RED official homepage document Creating Nodes.
+This page is for discussion on Slack and this page will be added and changed based on it.
 
 You can check the original contents of **Creating node definitions for Node-RED (node generator)** at [HERE](https://github.com/node-red/node-red.github.io/wiki/Node-Guideline-Contents).
 

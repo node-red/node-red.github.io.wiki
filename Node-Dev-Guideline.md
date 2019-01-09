@@ -135,11 +135,28 @@ And this part introduce bad cases aslo.
 
 ## Design
 
+Nodes are basically identified from icons, colors and names. Icons and names can be changed later by the user, but since they are basically used as they are, determining these items is a very important consideration item for node identification.
+
 ### Node's icon
+
+This part introduces the criteria for creating icons.
+1. Use existing icons provided by Node-RED.
+2. Create an icon for each product / function
+3. Create an icon for each node
 
 ### Node's color
 
+Select the color listed in [Background Colour](https://nodered.org/docs/creating-nodes/appearance) or specify the unique color of the product.
+
 ### Items that users can change
+
+| Item | Whether change by user is possible |
+| -------------------- | ------------------------ |
+| Node name | Permitted by node |
+| Icon | possible |
+| Node color | impossible |
+| Number of input ports | impossible |
+| Number of output ports | Allowed by node |
 
 # Improving quality
 

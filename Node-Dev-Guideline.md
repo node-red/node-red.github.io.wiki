@@ -143,7 +143,7 @@ And this part introduce bad cases aslo.
 
 # Improving quality
 
-It is important to ensure the quality of it, because node could be used in every flow, and the quality of the node influences the quality of the flow. Therefore, this chapter explain about tests as quality improvement.
+It is important to ensure the quality of it, because node could be used in every flow, and the quality of the node influences the quality of the flow. Therefore, this chapter explain about tests for quality improvement.
 
 ## Test
 

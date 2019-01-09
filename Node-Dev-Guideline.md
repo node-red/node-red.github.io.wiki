@@ -113,11 +113,25 @@ This section describes guidelines for naming conventions for these problems.
 
 ### Basic policy
 
+There are two policies. Firstly, make it a name that can be determined with category name / node name (but do not name it according to icon or color).
+And make the name as short as possible.
+
 ### Node's name
+
+· Only verbs
+· Only nouns
+· Verbs and nouns
+＋The first letter of a word is lowercase.
+＋Put a space between the word and the word.
 
 ### Category's classification and name
 
+A node must belong to one of the categories. In this part, we introduce criteria for deciding which category.
+
 ### Combination of category's name and node's name
+
+It must be uniquely identifiable together with category name and node name. And it is recommended that the node name be short so that the whole can be seen at a glance.
+And this part introduce bad cases aslo.
 
 ## Design
 

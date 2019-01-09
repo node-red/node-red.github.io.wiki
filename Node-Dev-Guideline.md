@@ -166,13 +166,29 @@ It is important to ensure the quality of it, because node could be used in every
 
 ## How to run the test
 
+There are three methods.
+1.Static analysis
+2.Manual test with operating Node-RED
+3.Automated test with test code
+Below, these three procedures will be explained.
+
 ## Static analysis
+
+By using the static analysis tool, it is possible to detect coding standard violation which can not be confirmed by error of source code or test by code execution. In addition, by using a code editor that can cooperate with the static analysis tool, it is also possible to prevent the above creation from coding time.
 
 ## Manual test with operatig Node-RED
 
+Check the operation by installing its own node in Node - RED and running it on Node - RED.
+
 ## Automated test with test code
 
+Create test code and test automatically. In consideration of test efficiency and regression test, it is desirable to be able to perform automatic test with test code as much as possible.
+In this part, preparation of test environment, creation of test code, execution, and notes will be explained.
+
 ## Original test items of node development
+
+* Testing package.json
+When Node - RED reads its own node, it reads by referring to the package.json of the node. Therefore, if there is an error in the description of package.json, it can not be read normally. It is recommended that you actually use the npm command to install your own node as an npm package and test whether it can be read by Node - RED.
 
 # Security and anonymity
 

@@ -22,7 +22,7 @@ Comments are very welcome. Let us know them on [Slack # docs] (https://node-red.
 
 Table of contents is shown in below. Overview of each chapter is shown in the next section of this page.  
 
->  - [Style](https://github.com/node-red/node-red.github.io/wiki/Flow-Dev-Guideline#sytle)  
+>  - [Style](https://github.com/node-red/node-red.github.io/wiki/Flow-Dev-Guideline#style)  
 >    - Align nodes  
 >    - Naming rule  
 >    - Using proper nodes  

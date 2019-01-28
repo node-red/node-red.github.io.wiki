@@ -21,6 +21,7 @@ Comments are very welcome. Let us know them on [Slack # docs] (https://node-red.
 ## Table of Contents  
 
 Table of contents is shown in below. Overview of each chapter is shown in the next section of this page.  
+This table will be the base for making sidebar of document page.
 
 >  - [Style](https://github.com/node-red/node-red.github.io/wiki/Flow-Dev-Guideline#style)  
 >    - Align nodes  

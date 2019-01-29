@@ -1,8 +1,8 @@
-**This page is for discussing how to make Flow Development Guideline.**  
-**Please do not edit this page.**  
-**If you have any opinions or ideas, please share on [Slack # docs](https://node-red.slack.com/).**  
-**This discussion will be reflected ideas from users once at the end of February.**  
-**After reflection, we will review the page and finish this discussion around March 10.**  
+**※This page is for discussing how to make Flow Development Guideline.**  
+**※Please do not edit this page.**  
+**※If you have any opinions or ideas, please share on [Slack # docs](https://node-red.slack.com/).**  
+**※This discussion will be reflected ideas from users once at the end of February.**  
+**※After reflection, we will review the page and finish this discussion around March 10.**  
 
 ## Introduction of this wiki page  
 

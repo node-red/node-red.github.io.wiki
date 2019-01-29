@@ -62,11 +62,11 @@ This chapter decribes some points to be noted in automatic and manual tests.
 
 or 
 
-[Creating Nodes](https://nodered.org/docs/creating-nodes/) 
+[Creating Nodes](https://nodered.org/docs/creating-nodes/)  
 -> [Creating your first node](https://nodered.org/docs/creating-nodes/first-node) 
 -> Testing your node in Node-RED(add as “Note”) 
 
-[Creating Nodes](https://nodered.org/docs/creating-nodes/) 
+[Creating Nodes](https://nodered.org/docs/creating-nodes/)  
 -> [Creating your first node](https://nodered.org/docs/creating-nodes/first-node) 
 -> Unit Testing(add as “Note”) 
 

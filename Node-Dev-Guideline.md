@@ -87,5 +87,4 @@ This chapter will describe the guide for using feature named Node Generator.
 ## Position to add 
 
 [Creating Nodes](https://nodered.org/docs/creating-nodes/)  
-
 -> Node Generator(*This chapter will be added as new table on the sidebar*) 

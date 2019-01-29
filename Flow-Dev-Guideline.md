@@ -12,7 +12,7 @@ Before adding guideline to the Node-RED official page through a pull request, we
 
 At first, we’d like to show a contents list and where to place it on Node-RED official page. After that, we will write the actual contents and discuss it with Node-RED community because we would reduce unnecessary work.  
 
-Comments are very welcome. Let us know them on [Slack # docs] (https://node-red.slack.com/).  
+Comments are very welcome. Let us know them on [Slack # docs](https://node-red.slack.com/).  
 
 ## Expecting discussion points  
 

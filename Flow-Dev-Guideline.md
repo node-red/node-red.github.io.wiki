@@ -1,6 +1,6 @@
 **※ This page is for discussing how to make Flow Development Guideline.**  
 **※ Please do not edit this page.**  
-**※ If you have any opinions or ideas, please share on [pull request](https://github.com/node-red/node-red.github.io/pull/46).**  
+**※ If you have any opinions or ideas, please share on [pull request](https://github.com/node-red/node-red.github.io/pull/92).**  
 **※ If you want to add something new, please write and share it.**  
 **※ This discussion will be reflected ideas from users once at the end of February.**  
 **※ After reflection, we will review the page and finish this discussion around March 10.**  
@@ -13,7 +13,7 @@ Before adding guideline to the Node-RED official page through a pull request, we
 
 At first, we’d like to show a contents list and where to place it on Node-RED official page. After that, we will write the actual contents and discuss it with Node-RED community because we would reduce unnecessary work.  
 
-Comments are very welcome. Let us know them on [pull request](https://github.com/node-red/node-red.github.io/pull/46).  
+Comments are very welcome. Let us know them on [pull request](https://github.com/node-red/node-red.github.io/pull/92).  
 
 ## Expecting discussion points  
 

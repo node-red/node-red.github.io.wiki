@@ -28,7 +28,9 @@ TBC
 
 For any browser performance issues, you firstly need to ensure that the problem is actually coming from something related to Node-RED. So you should turn off any browser extensions before continuing. An extension such as SimpleExtManager for Chromium browsers will assist with easily turning on/off extensions.
 
+### Debug Panel Performance
 
+It should be noted that the debug panel does have some limitations regarding performance. Though much improved in recent versions of Node-RED, you may still wish to limit the amount of debug output, especially more complex objects such as from the http-in node which can be very large and complex.
 
 ### Browser Performance Profiling
 

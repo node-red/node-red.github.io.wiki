@@ -44,6 +44,13 @@ You can also do multiple recordings and compare the heap over a longer period.
 
 TBC
 
+## Useful Nodes
+
+Some nodes that might help with overall analysis of flow performance:
+
+* [node-red-contrib-msg-speed](https://flows.nodered.org/node/node-red-contrib-msg-speed) - shows the speed at which messages are flowing.
+* [node-red-contrib-gc](https://flows.nodered.org/node/node-red-contrib-gc) - Analyses the V8 JavaScript engine's garbage collection routines.
+
 ## Other Articles
 
 * [How to use the Visual Studio Code debugger](https://it.knightnet.org.uk/kb/nr-qa/vscode-debugger/)
